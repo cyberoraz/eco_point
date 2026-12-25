@@ -1,0 +1,29 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+
+# Flutter / Dart build artifacts and logs
+**/.dart_tool/
+**/build/
+**/.flutter-plugins-dependencies
+**/android/.gradle/
+**/ios/Flutter/ephemeral/
+*.log
+**/pub_get_log.txt
+**/pub.log
+
+# Local scratch / working files
+/_*.py
+/_*.json
+/_*.txt
+/ceviri/_*
+!/ceviri/_build_translations.py
+/kiosk/_*.png
+/kiosk/_*.txt
+/kiosk/_dom_real.html
+/kiosk/_fix_i18n.py
+/kiosk/_patch_footer.py
+/kiosk/_add_i18n.py
