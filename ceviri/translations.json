@@ -1,0 +1,1754 @@
+{
+  "Ad Soyad": {
+    "id": "001",
+    "tk": "Ady we familiýasy",
+    "ru": "Имя и фамилия",
+    "en": "Full name"
+  },
+  "Ana Sayfa": {
+    "id": "002",
+    "tk": "Baş sahypa",
+    "ru": "Главная",
+    "en": "Home"
+  },
+  "Ana Sayfaya Dön": {
+    "id": "003",
+    "tk": "Baş sahypa dolan",
+    "ru": "На главную",
+    "en": "Back to Home"
+  },
+  "Ayarlar": {
+    "id": "004",
+    "tk": "Sazlamalar",
+    "ru": "Настройки",
+    "en": "Settings"
+  },
+  "Bilinmeyen atık türü": {
+    "id": "005",
+    "tk": "Näbelli galyndy görnüşi",
+    "ru": "Неизвестный тип отходов",
+    "en": "Unknown waste type"
+  },
+  "Bilinmeyen QR sürümü (v{sürüm}).": {
+    "id": "006",
+    "tk": "Näbelli QR wersiýasy (v{sürüm}).",
+    "ru": "Неизвестная версия QR (v{sürüm}).",
+    "en": "Unknown QR version (v{sürüm})."
+  },
+  "Bu Hafta": {
+    "id": "007",
+    "tk": "Şu hepde",
+    "ru": "За неделю",
+    "en": "This Week"
+  },
+  "Bu sayfa doğrudan açılırken beklenen veri eksik. Lütfen ana ekrandan ilgili aksiyonu tekrar dene.": {
+    "id": "008",
+    "tk": "Bu sahypa göni açylanda zerur maglumatlar ýetmezçilik edýär. Haýyş, baş sahypadan degişli amaly gaýtala.",
+    "ru": "Этот экран открыт напрямую, но нужные данные отсутствуют. Пожалуйста, повторите действие с главного экрана.",
+    "en": "This page was opened directly with missing data. Please repeat the action from the home screen."
+  },
+  "Cam": {
+    "id": "009",
+    "tk": "Aýna",
+    "ru": "Стекло",
+    "en": "Glass"
+  },
+  "Desteklenmeyen atık türü: {ham tür}.": {
+    "id": "010",
+    "tk": "Goldanylmaýan galyndy görnüşi: {ham tür}.",
+    "ru": "Неподдерживаемый тип отходов: {ham tür}.",
+    "en": "Unsupported waste type: {ham tür}."
+  },
+  "Desteklenmeyen QR türü: {tür}.": {
+    "id": "011",
+    "tk": "Goldanylmaýan QR görnüşi: {tür}.",
+    "ru": "Неподдерживаемый тип QR: {tür}.",
+    "en": "Unsupported QR type: {tür}."
+  },
+  "Karbon tasarrufu değeri varsayımsal katsayılarla yapılan tahmindir.": {
+    "id": "012",
+    "tk": "Uglerod tygşytlamasynyň bahasy çaklama koeffisiýentleri esasynda hasaplanýar.",
+    "ru": "Значение экономии углерода — это оценка по условным коэффициентам.",
+    "en": "Carbon savings value is an estimate based on assumed coefficients."
+  },
+  "Karton": {
+    "id": "013",
+    "tk": "Karton",
+    "ru": "Картон",
+    "en": "Cardboard"
+  },
+  "Kaydet": {
+    "id": "014",
+    "tk": "Ýatda sakla",
+    "ru": "Сохранить",
+    "en": "Save"
+  },
+  "Kâğıt": {
+    "id": "015",
+    "tk": "Kagyz",
+    "ru": "Бумага",
+    "en": "Paper"
+  },
+  "Merhaba, {ad}! 👋": {
+    "id": "016",
+    "tk": "Salam, {ad}! 👋",
+    "ru": "Привет, {ad}! 👋",
+    "en": "Hello, {ad}! 👋"
+  },
+  "Metal": {
+    "id": "017",
+    "tk": "Metal",
+    "ru": "Металл",
+    "en": "Metal"
+  },
+  "Plastik": {
+    "id": "018",
+    "tk": "Plastmassa",
+    "ru": "Пластик",
+    "en": "Plastic"
+  },
+  "QR içeriği çok uzun.": {
+    "id": "019",
+    "tk": "QR koduň mazmuny aşa uzyn.",
+    "ru": "Содержимое QR слишком длинное.",
+    "en": "QR content is too long."
+  },
+  "QR kodu bozuk veya tanınamadı.": {
+    "id": "020",
+    "tk": "QR kod zaýalanan ýa-da tanalmady.",
+    "ru": "QR-код повреждён или не распознан.",
+    "en": "QR code is corrupted or unrecognized."
+  },
+  "QR kodu bozuk: {field} alanı boş olamaz.": {
+    "id": "021",
+    "tk": "QR kod zaýalanan: {field} meýdany boş bolup bilmez.",
+    "ru": "Повреждённый QR-код: поле {field} не может быть пустым.",
+    "en": "Corrupted QR code: {field} cannot be empty."
+  },
+  "QR kodu bozuk: {field} alanı geçersiz.": {
+    "id": "022",
+    "tk": "QR kod zaýalanan: {field} meýdany nädogry.",
+    "ru": "Повреждённый QR-код: поле {field} недействительно.",
+    "en": "Corrupted QR code: {field} is invalid."
+  },
+  "QR kodu bozuk: {field} alanı çok uzun.": {
+    "id": "023",
+    "tk": "QR kod zaýalanan: {field} meýdany aşa uzyn.",
+    "ru": "Повреждённый QR-код: поле {field} слишком длинное.",
+    "en": "Corrupted QR code: {field} is too long."
+  },
+  "QR kodu bozuk: {field} sıfır veya negatif olamaz.": {
+    "id": "024",
+    "tk": "QR kod zaýalanan: {field} nola deň ýa-da otrisatel bolup bilmez.",
+    "ru": "Повреждённый QR-код: поле {field} не может быть нулевым или отрицательным.",
+    "en": "Corrupted QR code: {field} cannot be zero or negative."
+  },
+  "QR kodu bozuk: {field} tam sayı olmalı.": {
+    "id": "025",
+    "tk": "QR kod zaýalanan: {field} bitin san bolmaly.",
+    "ru": "Повреждённый QR-код: поле {field} должно быть целым числом.",
+    "en": "Corrupted QR code: {field} must be an integer."
+  },
+  "QR kodu bozuk: createdAt alanı geçersiz.": {
+    "id": "026",
+    "tk": "QR kod zaýalanan: createdAt meýdany nädogry.",
+    "ru": "Повреждённый QR-код: поле createdAt недействительно.",
+    "en": "Corrupted QR code: createdAt is invalid."
+  },
+  "QR kodu bozuk: points negatif olamaz.": {
+    "id": "027",
+    "tk": "QR kod zaýalanan: points otrisatel bolup bilmez.",
+    "ru": "Повреждённый QR-код: points не может быть отрицательным.",
+    "en": "Corrupted QR code: points cannot be negative."
+  },
+  "QR kodu bozuk: pointsPerKg geçersiz.": {
+    "id": "028",
+    "tk": "QR kod zaýalanan: pointsPerKg nädogry.",
+    "ru": "Повреждённый QR-код: pointsPerKg недействительно.",
+    "en": "Corrupted QR code: pointsPerKg is invalid."
+  },
+  "QR kodu bozuk: version alanı geçersiz.": {
+    "id": "029",
+    "tk": "QR kod zaýalanan: version meýdany nädogry.",
+    "ru": "Повреждённый QR-код: поле version недействительно.",
+    "en": "Corrupted QR code: version is invalid."
+  },
+  "QR kodu boş.": {
+    "id": "030",
+    "tk": "QR kod boş.",
+    "ru": "QR-код пуст.",
+    "en": "QR code is empty."
+  },
+  "Tamam": {
+    "id": "031",
+    "tk": "Bolýar",
+    "ru": "ОК",
+    "en": "OK"
+  },
+  "Tarih": {
+    "id": "032",
+    "tk": "Sene",
+    "ru": "Дата",
+    "en": "Date"
+  },
+  "Teslimat Başarılı!": {
+    "id": "033",
+    "tk": "Tabşyryş üstünlikli tamamlandy!",
+    "ru": "Доставка успешна!",
+    "en": "Delivery successful!"
+  },
+  "Tümünü Gör →": {
+    "id": "034",
+    "tk": "Hemmesini gör →",
+    "ru": "Смотреть все →",
+    "en": "See all →"
+  },
+  "Vazgeç": {
+    "id": "035",
+    "tk": "Ýatyr",
+    "ru": "Отмена",
+    "en": "Cancel"
+  },
+  "{puan} puan": {
+    "id": "036",
+    "tk": "{puan} bal",
+    "ru": "{puan} баллов",
+    "en": "{puan} points"
+  },
+  "%100 geri dönüştürülmüş karton klasör": {
+    "id": "037",
+    "tk": "%100 gaýtadan işlenen kartondan bukja",
+    "ru": "Папка из 100% переработанного картона",
+    "en": "100% recycled cardboard folder"
+  },
+  "10 Teslimat": {
+    "id": "038",
+    "tk": "10 gezek tabşyryş",
+    "ru": "10 доставок",
+    "en": "10 Deliveries"
+  },
+  "10 teslimat tamamlayarak deneyim kazandın.": {
+    "id": "039",
+    "tk": "10 gezek galyndy tabşyryp, tejribe topladyň.",
+    "ru": "Вы завершили 10 доставок и получили опыт.",
+    "en": "You completed 10 deliveries and gained experience."
+  },
+  "12 renk kalem seti": {
+    "id": "040",
+    "tk": "12 reňkli galam toplumy",
+    "ru": "Набор из 12 цветных карандашей",
+    "en": "12-color pencil set"
+  },
+  "24 renk boya kalemi": {
+    "id": "041",
+    "tk": "24 reňkli surat galamlary",
+    "ru": "24 цветных карандаша",
+    "en": "24-color colored pencils"
+  },
+  "25 kg Geri Dönüşüm": {
+    "id": "042",
+    "tk": "25 kg gaýtadan işlemek",
+    "ru": "25 кг переработки",
+    "en": "25 kg Recycled"
+  },
+  "3 kilogramdan fazla cam teslim ettin.": {
+    "id": "043",
+    "tk": "3 kilogramdan köp aýna tabşyrdyň.",
+    "ru": "Вы сдали более 3 килограммов стекла.",
+    "en": "You delivered over 3 kilograms of glass."
+  },
+  "3 kilogramdan fazla metal teslim ettin.": {
+    "id": "044",
+    "tk": "3 kilogramdan köp metal tabşyrdyň.",
+    "ru": "Вы сдали более 3 килограммов металла.",
+    "en": "You delivered over 3 kilograms of metal."
+  },
+  "5 kg Geri Dönüşüm": {
+    "id": "045",
+    "tk": "5 kg gaýtadan işlemek",
+    "ru": "5 кг переработки",
+    "en": "5 kg Recycled"
+  },
+  "5 kilogramdan fazla kâğıt teslim ettin.": {
+    "id": "046",
+    "tk": "5 kilogramdan köp kagyz tabşyrdyň.",
+    "ru": "Вы сдали более 5 килограммов бумаги.",
+    "en": "You delivered over 5 kilograms of paper."
+  },
+  "5 kilogramdan fazla plastik teslim ettin.": {
+    "id": "047",
+    "tk": "5 kilogramdan köp plastmassa tabşyrdyň.",
+    "ru": "Вы сдали более 5 килограммов пластика.",
+    "en": "You delivered over 5 kilograms of plastic."
+  },
+  "60 yaprak çizgili defter": {
+    "id": "048",
+    "tk": "60 sahypaly çyzykly depder",
+    "ru": "Тетрадь в линейку на 60 листов",
+    "en": "60-page lined notebook"
+  },
+  "Atık teslim ederek ilk puanını kazan!": {
+    "id": "049",
+    "tk": "Galyndy tabşyryp, ilkinji balyňy gazan!",
+    "ru": "Сдайте отходы и заработайте первые баллы!",
+    "en": "Deliver waste and earn your first points!"
+  },
+  "Atık Teslimini Onayla": {
+    "id": "050",
+    "tk": "Galyndy tabşyrylyşyny tassykla",
+    "ru": "Подтвердить доставку отходов",
+    "en": "Confirm Waste Delivery"
+  },
+  "Atık Türü": {
+    "id": "051",
+    "tk": "Galyndynyň görnüşi",
+    "ru": "Тип отходов",
+    "en": "Waste Type"
+  },
+  "Avatarını seç": {
+    "id": "052",
+    "tk": "Awataryňy saýla",
+    "ru": "Выберите аватар",
+    "en": "Choose your avatar"
+  },
+  "Açıklama": {
+    "id": "053",
+    "tk": "Düşündiriş",
+    "ru": "Описание",
+    "en": "Description"
+  },
+  "Ağaç": {
+    "id": "054",
+    "tk": "Agaç",
+    "ru": "Дерево",
+    "en": "Tree"
+  },
+  "Ağırlık": {
+    "id": "055",
+    "tk": "Agram",
+    "ru": "Вес",
+    "en": "Weight"
+  },
+  "Bakiye: {puan} puan": {
+    "id": "056",
+    "tk": "Bal hasaby: {puan} bal",
+    "ru": "Баланс: {puan} баллов",
+    "en": "Balance: {puan} points"
+  },
+  "Başarılarım": {
+    "id": "057",
+    "tk": "Üstünliklerim",
+    "ru": "Достижения",
+    "en": "My Achievements"
+  },
+  "Başlayalım!": {
+    "id": "058",
+    "tk": "Başlaly!",
+    "ru": "Начнём!",
+    "en": "Let's start!"
+  },
+  "Bildirim yok": {
+    "id": "059",
+    "tk": "Bildiriş ýok",
+    "ru": "Уведомлений нет",
+    "en": "No notifications"
+  },
+  "Bildirimler": {
+    "id": "060",
+    "tk": "Bildirişler",
+    "ru": "Уведомления",
+    "en": "Notifications"
+  },
+  "Boya Kalemleri": {
+    "id": "061",
+    "tk": "Surat galamlary",
+    "ru": "Цветные карандаши",
+    "en": "Colored Pencils"
+  },
+  "Bu işlem daha önce hesabına eklendi. Puan ikinci kez eklenmez.": {
+    "id": "062",
+    "tk": "Bu amal öň hasabyňa goşuldy. Bal ikinji gezek goşulmaz.",
+    "ru": "Эта операция уже была добавлена на ваш счёт. Баллы не начисляются повторно.",
+    "en": "This transaction was already added to your account. Points are not added twice."
+  },
+  "Bu işlem daha önce puanlandı. Puanlar tekrar eklenmez.": {
+    "id": "063",
+    "tk": "Bu amal üçin öň bal berildi. Ballar gaýtadan goşulmaz.",
+    "ru": "За эту операцию баллы уже начислены. Повторно они не начисляются.",
+    "en": "Points were already awarded for this transaction. They are not added again."
+  },
+  "Bu QR kod öğrenci kartı gibi görünüyor. Görevli uygulamasındaki teslimat sonucu QR kodunu okutmalısın.": {
+    "id": "064",
+    "tk": "Bu QR kod okuwçy kartyna meňzeýär. Jogapkär işgäriň programmasyndaky tabşyryş netijesiniň QR koduny okatmaly.",
+    "ru": "Этот QR-код похож на карточку ученика. Нужно отсканировать QR-код результата доставки в приложении сотрудника.",
+    "en": "This QR code looks like a student card. You should scan the delivery result QR code in the staff app."
+  },
+  "Bu QR makbuzu geçersiz veya tutarsız; puanlar eklenmedi.": {
+    "id": "065",
+    "tk": "Bu QR tassyknama nädogry ýa-da maglumatlary gabat gelmeýär; ballar goşulmady.",
+    "ru": "Этот QR-чек недействителен или данные не совпадают; баллы не начислены.",
+    "en": "This QR receipt is invalid or inconsistent; points were not added."
+  },
+  "Bu teslimat sana ait değil; hesabına eklenmedi.": {
+    "id": "066",
+    "tk": "Bu tabşyryş saňa degişli däl; hasabyňa goşulmady.",
+    "ru": "Эта доставка вам не принадлежит; баллы не начислены.",
+    "en": "This delivery does not belong to you; it was not added to your account."
+  },
+  "Bu ürün şu an satın alınamaz.": {
+    "id": "067",
+    "tk": "Bu önümi häzir satyn alyp bolmaýar.",
+    "ru": "Этот товар сейчас нельзя купить.",
+    "en": "This product cannot be purchased right now."
+  },
+  "Cam Dostu": {
+    "id": "068",
+    "tk": "Aýnanyň dosty",
+    "ru": "Друг стекла",
+    "en": "Glass Friend"
+  },
+  "Dayanıklı, geri dönüşümlü kumaştan okul çantası": {
+    "id": "069",
+    "tk": "Çydamly, gaýtadan işlenen matadan mekdep sumkasy",
+    "ru": "Школьный рюкзак из прочной переработанной ткани",
+    "en": "Durable school backpack made from recycled fabric"
+  },
+  "Defter": {
+    "id": "070",
+    "tk": "Depder",
+    "ru": "Тетрадь",
+    "en": "Notebook"
+  },
+  "Doğa seninle daha temiz!": {
+    "id": "071",
+    "tk": "Tebigat seniň bilen has arassa!",
+    "ru": "Природа с тобой чище!",
+    "en": "Nature is cleaner with you!"
+  },
+  "Dünya Kahramanı": {
+    "id": "072",
+    "tk": "Ýer şarynyň gahrymany",
+    "ru": "Герой Земли",
+    "en": "Earth Hero"
+  },
+  "Dünya Kahramanı Rozeti": {
+    "id": "073",
+    "tk": "Ýer şarynyň gahrymany nyşany",
+    "ru": "Значок «Герой Земли»",
+    "en": "Earth Hero Badge"
+  },
+  "Eco Kahramanı": {
+    "id": "074",
+    "tk": "Eko gahryman",
+    "ru": "Эко-герой",
+    "en": "Eco Hero"
+  },
+  "EcoPoint'e Aktarma": {
+    "id": "075",
+    "tk": "EcoPoint-a geçirmek",
+    "ru": "Перенос в EcoPoint",
+    "en": "Transfer to EcoPoint"
+  },
+  "Ekrandaki kod parlak ve net olsun; görevli bu kodu taradığında teslimat başlatılabilir.": {
+    "id": "076",
+    "tk": "Ekrandaky kod ýagty we aýdyň bolsun; jogapkär işgär kody okadanda tabşyryşy başlap bolýar.",
+    "ru": "Код на экране должен быть ярким и чётким; когда сотрудник отсканирует его, доставка начнётся.",
+    "en": "Keep the code on screen bright and clear; the delivery can begin when the staff member scans it."
+  },
+  "En az 3 karakter gir": {
+    "id": "077",
+    "tk": "Iň azyndan 3 nyşan giriz",
+    "ru": "Введите не менее 3 символов",
+    "en": "Enter at least 3 characters"
+  },
+  "Fidan": {
+    "id": "078",
+    "tk": "Nahal",
+    "ru": "Саженец",
+    "en": "Seedling"
+  },
+  "Fiyat: {puan} puan": {
+    "id": "079",
+    "tk": "Bahasy: {puan} bal",
+    "ru": "Цена: {puan} баллов",
+    "en": "Price: {puan} points"
+  },
+  "Geri": {
+    "id": "080",
+    "tk": "Yza",
+    "ru": "Назад",
+    "en": "Back"
+  },
+  "Geri Dön": {
+    "id": "081",
+    "tk": "Yza dolan",
+    "ru": "Вернуться",
+    "en": "Go Back"
+  },
+  "Geri Dönüştürülen": {
+    "id": "082",
+    "tk": "Gaýtadan işlenen",
+    "ru": "Переработано",
+    "en": "Recycled"
+  },
+  "Geri Dönüştürülmüş": {
+    "id": "083",
+    "tk": "Gaýtadan işlenilen",
+    "ru": "Переработанный",
+    "en": "Recycled"
+  },
+  "Geri Dönüşümlü Klasör": {
+    "id": "084",
+    "tk": "Gaýtadan işlenen bukja",
+    "ru": "Перерабатываемая папка",
+    "en": "Recycled Folder"
+  },
+  "Geri dönüşümlü malzemeden su matarası": {
+    "id": "085",
+    "tk": "Gaýtadan işlenen materialdan suw gaby",
+    "ru": "Бутылка для воды из переработанного материала",
+    "en": "Water bottle made from recycled material"
+  },
+  "Geçersiz adet.": {
+    "id": "086",
+    "tk": "Sany nädogry.",
+    "ru": "Неверное количество.",
+    "en": "Invalid quantity."
+  },
+  "Görevlinin gösterdiği teslimat QR kodunu bu alana okut": {
+    "id": "087",
+    "tk": "Jogapkär işgäriň görkezýän tabşyryş QR koduny şu ýere okat",
+    "ru": "Отсканируйте здесь QR-код доставки, который показывает сотрудник",
+    "en": "Scan the delivery QR code shown by the staff member here"
+  },
+  "Görevliye teslimatta bu kodu göster": {
+    "id": "088",
+    "tk": "Tabşyranyňda bu kody jogapkär işgäre görkez",
+    "ru": "При сдаче покажите этот код сотруднику",
+    "en": "Show this code to the staff member when delivering"
+  },
+  "Henüz puan yok": {
+    "id": "089",
+    "tk": "Entek bal ýok",
+    "ru": "Пока нет баллов",
+    "en": "No points yet"
+  },
+  "Henüz rozet kazanmadın. İlk teslimatını tamamla!": {
+    "id": "090",
+    "tk": "Entek nyşan gazanmadyň. Ilkinji tabşyryşyňy tamamla!",
+    "ru": "Вы ещё не получили значков. Завершите первую доставку!",
+    "en": "You haven't earned any badges yet. Complete your first delivery!"
+  },
+  "Henüz teslimat yok. QR kodu okutup ilk puanını kazan!": {
+    "id": "091",
+    "tk": "Entek tabşyryş ýok. QR kody okadyp, ilkinji balyňy gazan!",
+    "ru": "Доставок пока нет. Отсканируйте QR-код и заработайте первые баллы!",
+    "en": "No deliveries yet. Scan a QR code to earn your first points!"
+  },
+  "İlk atık teslimatını tamamladın!": {
+    "id": "092",
+    "tk": "Ilkinji galyndy tabşyryşyňy tamamladyň!",
+    "ru": "Вы завершили первую доставку отходов!",
+    "en": "You completed your first waste delivery!"
+  },
+  "İlk Teslimat": {
+    "id": "093",
+    "tk": "Ilkinji tabşyryş",
+    "ru": "Первая доставка",
+    "en": "First Delivery"
+  },
+  "İşlem ID": {
+    "id": "094",
+    "tk": "Amalyň ID-si",
+    "ru": "ID операции",
+    "en": "Transaction ID"
+  },
+  "İşlem Numarası": {
+    "id": "095",
+    "tk": "Amalyň belgisi",
+    "ru": "Номер операции",
+    "en": "Transaction Number"
+  },
+  "İşlem Tamamlanmadı": {
+    "id": "096",
+    "tk": "Amal tamamlanmady",
+    "ru": "Операция не завершена",
+    "en": "Transaction Not Completed"
+  },
+  "Kalem Seti": {
+    "id": "097",
+    "tk": "Galam toplumy",
+    "ru": "Набор карандашей",
+    "en": "Pencil Set"
+  },
+  "Kamera izni gerekli. Ayarlardan kamera iznini etkinleştirip tekrar dene.": {
+    "id": "098",
+    "tk": "Kamera rugsady gerek. Sazlamalardan kamera rugsadyny açyp, gaýtadan synanyş.",
+    "ru": "Требуется разрешение на камеру. Включите разрешение камеры в настройках и попробуйте снова.",
+    "en": "Camera permission is required. Enable camera permission in settings and try again."
+  },
+  "Kameraya erişilemiyor": {
+    "id": "099",
+    "tk": "Kamera girip bolmaýar",
+    "ru": "Нет доступа к камере",
+    "en": "Cannot access camera"
+  },
+  "Kapat": {
+    "id": "100",
+    "tk": "Ýap",
+    "ru": "Закрыть",
+    "en": "Close"
+  },
+  "Karbon tasarrufu: {değer} (varsayımsal tahmin)": {
+    "id": "101",
+    "tk": "Uglerod tygşytlamasy: {değer} (çaklama)",
+    "ru": "Экономия углерода: {değer} (расчётно)",
+    "en": "Carbon savings: {değer} (estimate)"
+  },
+  "Kayıt sırasında bir sorun oluştu. Lütfen tekrar dene.": {
+    "id": "102",
+    "tk": "Hasaba alnanda näsazlyk ýüze çykdy. Haýyş, gaýtadan synanyş.",
+    "ru": "При сохранении произошла ошибка. Попробуйте снова.",
+    "en": "Something went wrong while saving. Please try again."
+  },
+  "Kazanılan Puan": {
+    "id": "103",
+    "tk": "Gazanylan bal",
+    "ru": "Заработанные баллы",
+    "en": "Points Earned"
+  },
+  "Kazanıldı:": {
+    "id": "104",
+    "tk": "Gazanyldy:",
+    "ru": "Начислено:",
+    "en": "Earned:"
+  },
+  "Kitap": {
+    "id": "105",
+    "tk": "Kitap",
+    "ru": "Книга",
+    "en": "Book"
+  },
+  "Kolektif başarı rozeti": {
+    "id": "106",
+    "tk": "Bilelikdäki üstünlik nyşany",
+    "ru": "Коллективный значок достижения",
+    "en": "Collective achievement badge"
+  },
+  "Kâğıt Koruyucusu": {
+    "id": "107",
+    "tk": "Kagyzyň goragçysy",
+    "ru": "Защитник бумаги",
+    "en": "Paper Guardian"
+  },
+  "Küçük adımlar, büyük değişimler.": {
+    "id": "108",
+    "tk": "Kiçi ädimler, uly özgerişler.",
+    "ru": "Маленькие шаги — большие перемены.",
+    "en": "Small steps, big changes."
+  },
+  "Kırtasiye": {
+    "id": "109",
+    "tk": "Kanselýariýa",
+    "ru": "Канцтовары",
+    "en": "Stationery"
+  },
+  "Matara": {
+    "id": "110",
+    "tk": "Suw gaby",
+    "ru": "Бутылка для воды",
+    "en": "Water Bottle"
+  },
+  "Mağaza": {
+    "id": "111",
+    "tk": "Dükan",
+    "ru": "Магазин",
+    "en": "Store"
+  },
+  "Mağaza şu an boş": {
+    "id": "112",
+    "tk": "Dükan häzir boş",
+    "ru": "Магазин сейчас пуст",
+    "en": "The store is empty right now"
+  },
+  "Metal Ustası": {
+    "id": "113",
+    "tk": "Metal ussady",
+    "ru": "Мастер металла",
+    "en": "Metal Master"
+  },
+  "Mevcut Puanın": {
+    "id": "114",
+    "tk": "Häzirki balyň",
+    "ru": "Ваш баланс",
+    "en": "Current Points"
+  },
+  "Okul Adı": {
+    "id": "115",
+    "tk": "Mekdebiň ady",
+    "ru": "Название школы",
+    "en": "School Name"
+  },
+  "Okul adı gerekli": {
+    "id": "116",
+    "tk": "Mekdebiň ady hökmany",
+    "ru": "Укажите название школы",
+    "en": "School name is required"
+  },
+  "Orman": {
+    "id": "117",
+    "tk": "Tokaý",
+    "ru": "Лес",
+    "en": "Forest"
+  },
+  "Plastik Kahramanı": {
+    "id": "118",
+    "tk": "Plastmassa gahrymany",
+    "ru": "Герой пластика",
+    "en": "Plastic Hero"
+  },
+  "Profil": {
+    "id": "119",
+    "tk": "Profil",
+    "ru": "Профиль",
+    "en": "Profile"
+  },
+  "Profil bulunamadı": {
+    "id": "120",
+    "tk": "Profil tapylmady",
+    "ru": "Профиль не найден",
+    "en": "Profile not found"
+  },
+  "Profil kaydedilemedi. Lütfen tekrar dene.": {
+    "id": "121",
+    "tk": "Profil ýatda saklanyp bilmedi. Haýyş, gaýtadan synanyş.",
+    "ru": "Не удалось сохранить профиль. Попробуйте снова.",
+    "en": "Could not save profile. Please try again."
+  },
+  "Profil yalnızca bu cihazda saklanır; internet gerekmez.": {
+    "id": "122",
+    "tk": "Profil diňe şu enjamda saklanýar; internet gerek däl.",
+    "ru": "Профиль хранится только на этом устройстве; интернет не нужен.",
+    "en": "The profile is stored only on this device; no internet needed."
+  },
+  "Profili Düzenle": {
+    "id": "123",
+    "tk": "Profili redaktirle",
+    "ru": "Редактировать профиль",
+    "en": "Edit Profile"
+  },
+  "Profilin, puan geçmişin, rozetlerin ve ödül siparişlerin bu cihazdan kalıcı olarak silinecek. Bu işlem geri alınamaz.": {
+    "id": "124",
+    "tk": "Profiliň, bal taryhyň, nyşanlaryň we baýrak sargytlaryň şu enjamdan hemişelik pozular. Bu amaly yzyna gaýtaryp bolmaýar.",
+    "ru": "Ваш профиль, история баллов, значки и заказы наград будут навсегда удалены с этого устройства. Это действие нельзя отменить.",
+    "en": "Your profile, points history, badges, and reward orders will be permanently deleted from this device. This action cannot be undone."
+  },
+  "Profilini Oluştur": {
+    "id": "125",
+    "tk": "Profiliňi döret",
+    "ru": "Создайте профиль",
+    "en": "Create Your Profile"
+  },
+  "Profilini oluşturduktan sonra burada QR kodunuzu görebilirsiniz.": {
+    "id": "126",
+    "tk": "Profiliňi döredeniňden soň QR koduňy şu ýerde görüp bilersiň.",
+    "ru": "После создания профиля вы сможете увидеть здесь свой QR-код.",
+    "en": "After creating your profile, you can see your QR code here."
+  },
+  "Puan": {
+    "id": "127",
+    "tk": "Bal",
+    "ru": "Баллы",
+    "en": "Points"
+  },
+  "Puan Geçmişi": {
+    "id": "128",
+    "tk": "Ballaryň taryhy",
+    "ru": "История баллов",
+    "en": "Points History"
+  },
+  "Puan kazandığında ve rozet takıldığında bildirimler burada görünür.": {
+    "id": "129",
+    "tk": "Bal gazananyňda we nyşan alanyňda bildirişler şu ýerde görüner.",
+    "ru": "Когда вы получаете баллы или значок, уведомления появляются здесь.",
+    "en": "When you earn points or receive a badge, notifications appear here."
+  },
+  "Puanlar": {
+    "id": "130",
+    "tk": "Ballar",
+    "ru": "Баллы",
+    "en": "Points"
+  },
+  "Puanları Hesabıma Ekle": {
+    "id": "131",
+    "tk": "Ballary hasabyma goş",
+    "ru": "Добавить баллы на счёт",
+    "en": "Add Points to My Account"
+  },
+  "Puanların hesabına eklendi": {
+    "id": "132",
+    "tk": "Ballaryň hasabyňa goşuldy",
+    "ru": "Баллы добавлены на ваш счёт",
+    "en": "Points added to your account"
+  },
+  "QR Okunamadı": {
+    "id": "133",
+    "tk": "QR kod okalmady",
+    "ru": "QR не распознан",
+    "en": "QR Not Read"
+  },
+  "QR Tara": {
+    "id": "134",
+    "tk": "QR kody oka",
+    "ru": "Сканировать QR",
+    "en": "Scan QR"
+  },
+  "Rozet": {
+    "id": "135",
+    "tk": "Nyşan",
+    "ru": "Значок",
+    "en": "Badge"
+  },
+  "Satın Al": {
+    "id": "136",
+    "tk": "Satyn al",
+    "ru": "Купить",
+    "en": "Buy"
+  },
+  "Satın alma tamamlanamadı. Lütfen tekrar dene.": {
+    "id": "137",
+    "tk": "Satyn alyş tamamlanyp bilmedi. Haýyş, gaýtadan synanyş.",
+    "ru": "Не удалось завершить покупку. Попробуйте снова.",
+    "en": "Could not complete the purchase. Please try again."
+  },
+  "Seviyen": {
+    "id": "138",
+    "tk": "Derejäň",
+    "ru": "Ваш уровень",
+    "en": "Your Level"
+  },
+  "Sil": {
+    "id": "139",
+    "tk": "Poz",
+    "ru": "Удалить",
+    "en": "Delete"
+  },
+  "Son Teslimatlar": {
+    "id": "140",
+    "tk": "Soňky tabşyryşlar",
+    "ru": "Последние доставки",
+    "en": "Recent Deliveries"
+  },
+  "Stok: {adet} adet": {
+    "id": "141",
+    "tk": "Gor: {adet} sany",
+    "ru": "В наличии: {adet} шт.",
+    "en": "Stock: {adet} pcs"
+  },
+  "Stokta yok": {
+    "id": "142",
+    "tk": "Ätiýaçlykda ýok",
+    "ru": "Нет в наличии",
+    "en": "Out of stock"
+  },
+  "Sürgün": {
+    "id": "143",
+    "tk": "Baldak",
+    "ru": "Побег",
+    "en": "Shoot"
+  },
+  "Sınıf (ör. 5-A)": {
+    "id": "144",
+    "tk": "Synp (mysal üçin, 5-A)",
+    "ru": "Класс (например, 5-А)",
+    "en": "Class (e.g., 5-A)"
+  },
+  "Sınıf gerekli": {
+    "id": "145",
+    "tk": "Synp hökmany",
+    "ru": "Укажите класс",
+    "en": "Class is required"
+  },
+  "Sırt Çantası": {
+    "id": "146",
+    "tk": "Arka sumkasy",
+    "ru": "Рюкзак",
+    "en": "Backpack"
+  },
+  "Tekrar Dene": {
+    "id": "147",
+    "tk": "Gaýtadan synanyş",
+    "ru": "Попробовать снова",
+    "en": "Try Again"
+  },
+  "Teslim Tarihi": {
+    "id": "148",
+    "tk": "Tabşyryş senesi",
+    "ru": "Дата доставки",
+    "en": "Delivery Date"
+  },
+  "Teslimat Doğrulandı!": {
+    "id": "149",
+    "tk": "Tabşyryş tassyklandy!",
+    "ru": "Доставка подтверждена!",
+    "en": "Delivery Confirmed!"
+  },
+  "Teslimat Makbuzunu Tara": {
+    "id": "150",
+    "tk": "Tabşyryş tassyknamasyny oka",
+    "ru": "Сканировать квитанцию доставки",
+    "en": "Scan Delivery Receipt"
+  },
+  "Teslimat onaylanamadı. Tekrar dene.": {
+    "id": "151",
+    "tk": "Tabşyryş tassyklanyp bilmedi. Gaýtadan synanyş.",
+    "ru": "Не удалось подтвердить доставку. Попробуйте снова.",
+    "en": "Delivery could not be confirmed. Try again."
+  },
+  "Teslimat onaylandı": {
+    "id": "152",
+    "tk": "Tabşyryş tassyklandy",
+    "ru": "Доставка подтверждена",
+    "en": "Delivery confirmed"
+  },
+  "Teslimat Puanı": {
+    "id": "153",
+    "tk": "Tabşyryş baly",
+    "ru": "Баллы за доставку",
+    "en": "Delivery Points"
+  },
+  "Topladığın atıklar puanına dönüşür, puanlarınla okul eşyalarına sahip ol!": {
+    "id": "154",
+    "tk": "Toplan galyndylaryň bala öwrülýär, ballaryň bilen mekdep esbaplaryny satyn alyp bilersiň!",
+    "ru": "Собранные отходы превращаются в баллы, а за баллы можно получить школьные принадлежности!",
+    "en": "The waste you collect turns into points, and you can use your points to get school supplies!"
+  },
+  "Toplam Atık": {
+    "id": "155",
+    "tk": "Jemi galyndy",
+    "ru": "Всего отходов",
+    "en": "Total Waste"
+  },
+  "Toplam Puan": {
+    "id": "156",
+    "tk": "Jemi bal",
+    "ru": "Всего баллов",
+    "en": "Total Points"
+  },
+  "Toplam Puanın": {
+    "id": "157",
+    "tk": "Jemi balyň",
+    "ru": "Всего баллов",
+    "en": "Total Points"
+  },
+  "Toplamda 25 kilogram atık teslim ettin.": {
+    "id": "158",
+    "tk": "Jemi 25 kilogram galyndy tabşyrdyň.",
+    "ru": "Всего вы сдали 25 килограммов отходов.",
+    "en": "You have delivered a total of 25 kilograms of waste."
+  },
+  "Toplamda 5 kilogram atık teslim ettin.": {
+    "id": "159",
+    "tk": "Jemi 5 kilogram galyndy tabşyrdyň.",
+    "ru": "Всего вы сдали 5 килограммов отходов.",
+    "en": "You have delivered a total of 5 kilograms of waste."
+  },
+  "Tüm veriler silinsin mi?": {
+    "id": "160",
+    "tk": "Ähli maglumatlar pozulsynmy?",
+    "ru": "Удалить все данные?",
+    "en": "Delete all data?"
+  },
+  "Tümünü Gör": {
+    "id": "161",
+    "tk": "Hemmesini gör",
+    "ru": "Смотреть все",
+    "en": "See All"
+  },
+  "Yaprak": {
+    "id": "162",
+    "tk": "Ýaprak",
+    "ru": "Лист",
+    "en": "Leaf"
+  },
+  "Yaş grubuna uygun okuma kitabı": {
+    "id": "163",
+    "tk": "Ýaş toparyna laýyk okalýan kitap",
+    "ru": "Книга для чтения, подходящая по возрасту",
+    "en": "Age-appropriate reading book"
+  },
+  "Yaşam Bahçesi": {
+    "id": "164",
+    "tk": "Durmuş bagy",
+    "ru": "Сад жизни",
+    "en": "Garden of Life"
+  },
+  "Yeni rozet": {
+    "id": "165",
+    "tk": "Täze nyşan",
+    "ru": "Новый значок",
+    "en": "New badge"
+  },
+  "Yeni rozet: {rozet adı}": {
+    "id": "166",
+    "tk": "Täze nyşan: {rozet adı}",
+    "ru": "Новый значок: {rozet adı}",
+    "en": "New badge: {rozet adı}"
+  },
+  "Yeniden Tara": {
+    "id": "167",
+    "tk": "Gaýtadan oka",
+    "ru": "Сканировать снова",
+    "en": "Scan Again"
+  },
+  "Yerel Verileri Sıfırla": {
+    "id": "168",
+    "tk": "Ýerli maglumatlary nolla",
+    "ru": "Сбросить локальные данные",
+    "en": "Reset Local Data"
+  },
+  "Yetersiz puan": {
+    "id": "169",
+    "tk": "Bal ýeterlik däl",
+    "ru": "Недостаточно баллов",
+    "en": "Insufficient points"
+  },
+  "Yetersiz puan bakiyesi.": {
+    "id": "170",
+    "tk": "Hasapdaky bal ýeterlik däl.",
+    "ru": "Недостаточно баллов на счету.",
+    "en": "Insufficient point balance."
+  },
+  "Yetersiz puan! {eksik puan} puandan fazlasına ihtiyacın var.": {
+    "id": "171",
+    "tk": "Bal ýeterlik däl! Saňa ýene {eksik puan} bal gerek.",
+    "ru": "Недостаточно баллов! Вам нужно ещё {eksik puan} баллов.",
+    "en": "Not enough points! You need {eksik puan} more points."
+  },
+  "{atık türü} teslim edildi · {ağırlık}": {
+    "id": "172",
+    "tk": "{atık türü} tabşyryldy · {ağırlık}",
+    "ru": "{atık türü} доставлено · {ağırlık}",
+    "en": "{atık türü} delivered · {ağırlık}"
+  },
+  "{atık türü} · {ağırlık}": {
+    "id": "173",
+    "tk": "{atık türü} · {ağırlık}",
+    "ru": "{atık türü} · {ağırlık}",
+    "en": "{atık türü} · {ağırlık}"
+  },
+  "{atık türü} · {ağırlık} · +{puan} puan": {
+    "id": "174",
+    "tk": "{atık türü} · {ağırlık} · +{puan} bal",
+    "ru": "{atık türü} · {ağırlık} · +{puan} баллов",
+    "en": "{atık türü} · {ağırlık} · +{puan} points"
+  },
+  "{haftalık kg} / {hedef kg} kg": {
+    "id": "175",
+    "tk": "{haftalık kg} / {hedef kg} kg",
+    "ru": "{haftalık kg} / {hedef kg} kg",
+    "en": "{haftalık kg} / {hedef kg} kg"
+  },
+  "{mevcut kg} / {hedef kg} kg": {
+    "id": "176",
+    "tk": "{mevcut kg} / {hedef kg} kg",
+    "ru": "{mevcut kg} / {hedef kg} kg",
+    "en": "{mevcut kg} / {hedef kg} kg"
+  },
+  "{puan} PUAN": {
+    "id": "177",
+    "tk": "{puan} BAL",
+    "ru": "{puan} БАЛЛОВ",
+    "en": "{puan} POINTS"
+  },
+  "{ödül adı} ×{adet} · −{puan} puan · Sipariş: {tarih}": {
+    "id": "178",
+    "tk": "{ödül adı} ×{adet} · −{puan} bal · Sargyt: {tarih}",
+    "ru": "{ödül adı} ×{adet} · −{puan} баллов · Заказ: {tarih}",
+    "en": "{ödül adı} ×{adet} · −{puan} points · Order: {tarih}"
+  },
+  "{ödül adı} ödülü alındı ×{adet} · −{puan} puan": {
+    "id": "179",
+    "tk": "{ödül adı} baýragy alyndy ×{adet} · −{puan} bal",
+    "ru": "Награда {ödül adı} получена ×{adet} · −{puan} баллов",
+    "en": "{ödül adı} reward claimed ×{adet} · −{puan} points"
+  },
+  "{ödül adı} ödülü alındı!": {
+    "id": "180",
+    "tk": "{ödül adı} baýragy alyndy!",
+    "ru": "Награда {ödül adı} получена!",
+    "en": "{ödül adı} reward claimed!"
+  },
+  "Ödül": {
+    "id": "181",
+    "tk": "Baýrak",
+    "ru": "Награда",
+    "en": "Reward"
+  },
+  "Ödül alındı!": {
+    "id": "182",
+    "tk": "Baýrak alyndy!",
+    "ru": "Награда получена!",
+    "en": "Reward claimed!"
+  },
+  "Ödül Harcaması": {
+    "id": "183",
+    "tk": "Baýrak üçin çykdajy",
+    "ru": "Трата на награду",
+    "en": "Reward Spending"
+  },
+  "Ödül Mağazası": {
+    "id": "184",
+    "tk": "Baýrak dükany",
+    "ru": "Магазин наград",
+    "en": "Reward Store"
+  },
+  "Ödüller okul yetkilileri tarafından tanımlanır.": {
+    "id": "185",
+    "tk": "Baýraklar mekdebiň jogapkär işgärleri tarapyndan kesgitlenýär.",
+    "ru": "Награды определяются сотрудниками школы.",
+    "en": "Rewards are defined by school staff."
+  },
+  "Önce bir öğrenci profili oluşturmalısın.": {
+    "id": "186",
+    "tk": "Ilki okuwçy profilini döretmeli.",
+    "ru": "Сначала нужно создать профиль ученика.",
+    "en": "You must create a student profile first."
+  },
+  "Önce profilini oluştur.": {
+    "id": "187",
+    "tk": "Ilki profiliňi döret.",
+    "ru": "Сначала создайте профиль.",
+    "en": "Create your profile first."
+  },
+  "Öğrenci numarası (isteğe bağlı)": {
+    "id": "188",
+    "tk": "Okuwçy belgisi (islege görä)",
+    "ru": "Номер ученика (необязательно)",
+    "en": "Student number (optional)"
+  },
+  "Öğrenci QR Kodum": {
+    "id": "189",
+    "tk": "Okuwçy QR kodum",
+    "ru": "Мой QR-код ученика",
+    "en": "My Student QR Code"
+  },
+  "Öğretmeninden teslim alabilirsin 🎁": {
+    "id": "190",
+    "tk": "Mugallymyňdan alyp bilersiň 🎁",
+    "ru": "Ты можешь получить у учителя 🎁",
+    "en": "You can get it from your teacher 🎁"
+  },
+  "Ürün bulunamadı.": {
+    "id": "191",
+    "tk": "Önüm tapylmady.",
+    "ru": "Товар не найден.",
+    "en": "Product not found."
+  },
+  "Ürün satışta değil.": {
+    "id": "192",
+    "tk": "Önüm satuwda däl.",
+    "ru": "Товар не продаётся.",
+    "en": "Product is not for sale."
+  },
+  "Ürün stokta yok.": {
+    "id": "193",
+    "tk": "Önüm ätiýaçlykda ýok.",
+    "ru": "Товара нет в наличии.",
+    "en": "Product is out of stock."
+  },
+  "* {karbon notu}": {
+    "id": "194",
+    "tk": "* {karbon notu}",
+    "ru": "* {karbon notu}",
+    "en": "* {karbon notu}"
+  },
+  "Atık türü dağılımı (kg)": {
+    "id": "195",
+    "tk": "Galyndylaryň görnüşler boýunça paýlanyşy (kg)",
+    "ru": "Распределение отходов по типам (кг)",
+    "en": "Waste type distribution (kg)"
+  },
+  "Atık Türü Seçin": {
+    "id": "196",
+    "tk": "Galyndynyň görnüşini saýlaň",
+    "ru": "Выберите тип отходов",
+    "en": "Select Waste Type"
+  },
+  "Atıklar değer, doğa gelecek.": {
+    "id": "197",
+    "tk": "Galyndy gymmatlykdyr, tebigat geljekdir.",
+    "ru": "Отходы — это ценность, природа — это будущее.",
+    "en": "Waste is value, nature is the future."
+  },
+  "Açık": {
+    "id": "198",
+    "tk": "Açyk",
+    "ru": "Светлая",
+    "en": "Light"
+  },
+  "Ağırlık (kg)": {
+    "id": "199",
+    "tk": "Agram (kg)",
+    "ru": "Вес (кг)",
+    "en": "Weight (kg)"
+  },
+  "Ağırlık en az {min ağırlık} olmalı.": {
+    "id": "200",
+    "tk": "Agram iň azyndan {min ağırlık} bolmaly.",
+    "ru": "Вес должен быть не менее {min ağırlık}.",
+    "en": "Weight must be at least {min ağırlık}."
+  },
+  "Ağırlık geçersiz; sayı girin.": {
+    "id": "201",
+    "tk": "Agram nädogry; san giriziň.",
+    "ru": "Неверный вес; введите число.",
+    "en": "Invalid weight; enter a number."
+  },
+  "Başla": {
+    "id": "202",
+    "tk": "Başla",
+    "ru": "Начать",
+    "en": "Start"
+  },
+  "Bozuk veya geçersiz yedek dosyası.": {
+    "id": "203",
+    "tk": "Ätiýaçlyk nusga faýly zaýalanan ýa-da nädogry.",
+    "ru": "Повреждённый или недействительный файл резервной копии.",
+    "en": "Corrupted or invalid backup file."
+  },
+  "Bu atık türü devre dışı; ayarlardan bakın.": {
+    "id": "204",
+    "tk": "Bu galyndy görnüşi öçürilen; sazlamalardan barlaň.",
+    "ru": "Этот тип отходов отключён; проверьте настройки.",
+    "en": "This waste type is disabled; check settings."
+  },
+  "Bu bilgiler yalnızca cihazında saklanır ve teslimat kayıtlarında görevli kimliği olarak kullanılır.": {
+    "id": "205",
+    "tk": "Bu maglumatlar diňe enjamyňyzda saklanýar we tabşyryş ýazgylarynda jogapkär işgäriň şahsyýetini görkezmek üçin ulanylýar.",
+    "ru": "Эти данные хранятся только на вашем устройстве и используются как идентификатор сотрудника в записях доставок.",
+    "en": "This information is stored only on your device and is used as the staff identity in delivery records."
+  },
+  "Bu bir teslimat makbuzu; buraya öğrenci kimlik QR okutulmalı.": {
+    "id": "206",
+    "tk": "Bu tabşyryş tassyknamasy; şu ýerde okuwçynyň şahsyýet QR kody okadylmaly.",
+    "ru": "Это квитанция доставки; сюда нужно отсканировать QR-код ученика.",
+    "en": "This is a delivery receipt; a student ID QR must be scanned here."
+  },
+  "Bu hafta (kg)": {
+    "id": "207",
+    "tk": "Şu hepde (kg)",
+    "ru": "На этой неделе (кг)",
+    "en": "This week (kg)"
+  },
+  "Bugün": {
+    "id": "208",
+    "tk": "Şu gün",
+    "ru": "Сегодня",
+    "en": "Today"
+  },
+  "Bugün de doğa için birlikteyiz.": {
+    "id": "209",
+    "tk": "Şu gün hem tebigat üçin bilelikde hereket edýäris.",
+    "ru": "Сегодня мы вместе ради природы.",
+    "en": "Today we act together for nature."
+  },
+  "Bugünkü Teslimat": {
+    "id": "210",
+    "tk": "Şu günki tabşyryş",
+    "ru": "Доставок сегодня",
+    "en": "Today's Deliveries"
+  },
+  "Cam şişeler ve kavanozlar": {
+    "id": "211",
+    "tk": "Aýna çüýşeler we bankalar",
+    "ru": "Стеклянные бутылки и банки",
+    "en": "Glass bottles and jars"
+  },
+  "Cmt": {
+    "id": "212",
+    "tk": "Şen",
+    "ru": "Сб",
+    "en": "Sat"
+  },
+  "CO₂ tasarrufu*": {
+    "id": "213",
+    "tk": "CO₂ tygşytlamasy*",
+    "ru": "Экономия CO₂*",
+    "en": "CO₂ savings*"
+  },
+  "Cum": {
+    "id": "214",
+    "tk": "Juma",
+    "ru": "Пт",
+    "en": "Fri"
+  },
+  "Dağıtılan puan": {
+    "id": "215",
+    "tk": "Paýlanan ballar",
+    "ru": "Распределённые баллы",
+    "en": "Points distributed"
+  },
+  "Defter, gazete ve kağıtlar": {
+    "id": "216",
+    "tk": "Depderler, gazetler we kagyzlar",
+    "ru": "Тетради, газеты и бумага",
+    "en": "Notebooks, newspapers and paper"
+  },
+  "Desteklenmeyen QR türü.": {
+    "id": "217",
+    "tk": "Goldanylmaýan QR görnüşi.",
+    "ru": "Неподдерживаемый тип QR.",
+    "en": "Unsupported QR type."
+  },
+  "Devre dışı": {
+    "id": "218",
+    "tk": "Öçürilen",
+    "ru": "Отключено",
+    "en": "Disabled"
+  },
+  "Doğrulandı, tartım ekranı açılıyor...": {
+    "id": "219",
+    "tk": "Tassyklandy, agram çekmek sahypasy açylýar...",
+    "ru": "Подтверждено, открывается экран взвешивания...",
+    "en": "Confirmed, opening weighing screen..."
+  },
+  "EcoCollect çevrimdışı çalışır; tüm veriler yalnızca bu cihazda saklanır.": {
+    "id": "220",
+    "tk": "EcoCollect internetsiz işleýär; ähli maglumatlar diňe şu enjamda saklanýar.",
+    "ru": "EcoCollect работает автономно; все данные хранятся только на этом устройстве.",
+    "en": "EcoCollect works offline; all data is stored only on this device."
+  },
+  "Evet, sıfırla": {
+    "id": "221",
+    "tk": "Hawa, nolla",
+    "ru": "Да, сбросить",
+    "en": "Yes, reset"
+  },
+  "Geçersiz oran.": {
+    "id": "222",
+    "tk": "Nädogry gatnaşyk.",
+    "ru": "Неверный коэффициент.",
+    "en": "Invalid rate."
+  },
+  "Geçmiş": {
+    "id": "223",
+    "tk": "Taryh",
+    "ru": "История",
+    "en": "History"
+  },
+  "Görevli": {
+    "id": "224",
+    "tk": "Jogapkär işgär",
+    "ru": "Сотрудник",
+    "en": "Staff"
+  },
+  "Görevli profili oluştur": {
+    "id": "225",
+    "tk": "Jogapkär işgäriň profilini döret",
+    "ru": "Создайте профиль сотрудника",
+    "en": "Create Staff Profile"
+  },
+  "Haftalık İstatistik": {
+    "id": "226",
+    "tk": "Hepdelik statistika",
+    "ru": "Статистика за неделю",
+    "en": "Weekly Statistics"
+  },
+  "Henüz teslimat yok. İlk öğrenci QR kodunu okut.": {
+    "id": "227",
+    "tk": "Entek tabşyryş ýok. Ilkinji okuwçynyň QR koduny okat.",
+    "ru": "Доставок пока нет. Отсканируйте первый QR-код ученика.",
+    "en": "No deliveries yet. Scan the first student QR code."
+  },
+  "Hesaplanan Puan": {
+    "id": "228",
+    "tk": "Hasaplanan bal",
+    "ru": "Рассчитанные баллы",
+    "en": "Calculated Points"
+  },
+  "İsim (en az 2 karakter) ve toplama noktası zorunludur.": {
+    "id": "229",
+    "tk": "At (iň azyndan 2 nyşan) we ýygnama nokady hökmany.",
+    "ru": "Имя (не менее 2 символов) и пункт сбора обязательны.",
+    "en": "Name (at least 2 characters) and collection point are required."
+  },
+  "İçe Aktar": {
+    "id": "230",
+    "tk": "Import et",
+    "ru": "Импортировать",
+    "en": "Import"
+  },
+  "İçe aktarım tamamlanamadı.": {
+    "id": "231",
+    "tk": "Import tamamlanyp bilmedi.",
+    "ru": "Не удалось импортировать.",
+    "en": "Import could not be completed."
+  },
+  "İşlem No": {
+    "id": "232",
+    "tk": "Amalyň belgisi",
+    "ru": "№ операции",
+    "en": "Trans. No"
+  },
+  "İşlem numarası kopyalandı": {
+    "id": "233",
+    "tk": "Amalyň belgisi göçürildi",
+    "ru": "Номер операции скопирован",
+    "en": "Transaction number copied"
+  },
+  "İşlem numarasını kopyala": {
+    "id": "234",
+    "tk": "Amalyň belgisini göçür",
+    "ru": "Копировать номер операции",
+    "en": "Copy transaction number"
+  },
+  "JSON yedek dışa aktar": {
+    "id": "235",
+    "tk": "JSON ätiýaçlyk nusgasyny eksport et",
+    "ru": "Экспортировать JSON-резервную копию",
+    "en": "Export JSON backup"
+  },
+  "JSON yedek içe aktar (birleştir)": {
+    "id": "236",
+    "tk": "JSON ätiýaçlyk nusgasyny import et (birleşdir)",
+    "ru": "Импортировать JSON-копию (объединить)",
+    "en": "Import JSON backup (merge)"
+  },
+  "JSON yedeği yapıştır": {
+    "id": "237",
+    "tk": "JSON ätiýaçlyk nusgasyny şu ýere goý",
+    "ru": "Вставьте JSON-копию",
+    "en": "Paste JSON backup"
+  },
+  "Karton kutular ve mukavva": {
+    "id": "238",
+    "tk": "Karton gutular we galyň karton",
+    "ru": "Картонные коробки и картон",
+    "en": "Cardboard boxes and paperboard"
+  },
+  "Kaydediliyor…": {
+    "id": "239",
+    "tk": "Ýatda saklanýar…",
+    "ru": "Сохранение…",
+    "en": "Saving…"
+  },
+  "Kaydet ve Makbuz QR Göster": {
+    "id": "240",
+    "tk": "Ýatda sakla we tassyknamanyň QR koduny görkez",
+    "ru": "Сохранить и показать QR квитанции",
+    "en": "Save and Show Receipt QR"
+  },
+  "Kayıt bulunamadı.": {
+    "id": "241",
+    "tk": "Ýazgy tapylmady.",
+    "ru": "Запись не найдена.",
+    "en": "Record not found."
+  },
+  "kg CO₂": {
+    "id": "242",
+    "tk": "kg CO₂",
+    "ru": "кг CO₂",
+    "en": "kg CO₂"
+  },
+  "Konserve ve alüminyum kutular": {
+    "id": "243",
+    "tk": "Konserwa we alýumin bankalary",
+    "ru": "Жестяные и алюминиевые банки",
+    "en": "Cans and aluminum tins"
+  },
+  "Koyu": {
+    "id": "244",
+    "tk": "Garaňky",
+    "ru": "Тёмная",
+    "en": "Dark"
+  },
+  "Oran güncellenemedi.": {
+    "id": "245",
+    "tk": "Gatnaşyk täzelenip bilmedi.",
+    "ru": "Не удалось обновить коэффициент.",
+    "en": "Rate could not be updated."
+  },
+  "Paz": {
+    "id": "246",
+    "tk": "Ýek",
+    "ru": "Вс",
+    "en": "Sun"
+  },
+  "Per": {
+    "id": "247",
+    "tk": "Pen",
+    "ru": "Чт",
+    "en": "Thu"
+  },
+  "Profil bilgileri": {
+    "id": "248",
+    "tk": "Profil maglumatlary",
+    "ru": "Данные профиля",
+    "en": "Profile information"
+  },
+  "Profil oluşturulamadı. Lütfen tekrar deneyin.": {
+    "id": "249",
+    "tk": "Profil döredilip bilmedi. Haýyş, gaýtadan synanyşyň.",
+    "ru": "Профиль не создан. Попробуйте снова.",
+    "en": "Profile could not be created. Please try again."
+  },
+  "Puan oranları (puan/kg)": {
+    "id": "250",
+    "tk": "Bal nyrhlary (bal/kg)",
+    "ru": "Коэффициенты баллов (баллов/кг)",
+    "en": "Point rates (points/kg)"
+  },
+  "Puan oranı geçersiz; ayarlardan kontrol edin.": {
+    "id": "251",
+    "tk": "Bal nyrhy nädogry; sazlamalardan barlaň.",
+    "ru": "Неверный коэффициент баллов; проверьте настройки.",
+    "en": "Invalid point rate; check settings."
+  },
+  "Pzt": {
+    "id": "252",
+    "tk": "Duş",
+    "ru": "Пн",
+    "en": "Mon"
+  },
+  "QR okunamadı: {hata}": {
+    "id": "253",
+    "tk": "QR kod okalmady: {hata}",
+    "ru": "QR не распознан: {hata}",
+    "en": "QR could not be read: {hata}"
+  },
+  "QR okunamadı; tekrar deneyin.": {
+    "id": "254",
+    "tk": "QR kod okalmady; gaýtadan synanyň.",
+    "ru": "QR не распознан; попробуйте снова.",
+    "en": "QR could not be read; please try again."
+  },
+  "Raporlar": {
+    "id": "255",
+    "tk": "Hasabatlar",
+    "ru": "Отчёты",
+    "en": "Reports"
+  },
+  "Sal": {
+    "id": "256",
+    "tk": "Siş",
+    "ru": "Вт",
+    "en": "Tue"
+  },
+  "Sistem": {
+    "id": "257",
+    "tk": "Ulgam",
+    "ru": "Системная",
+    "en": "System"
+  },
+  "Son 7 gün": {
+    "id": "258",
+    "tk": "Soňky 7 gün",
+    "ru": "Последние 7 дней",
+    "en": "Last 7 days"
+  },
+  "Son İşlemler": {
+    "id": "259",
+    "tk": "Soňky amallar",
+    "ru": "Последние операции",
+    "en": "Recent Transactions"
+  },
+  "Tek seferde en fazla {max ağırlık} kabul ediliyor.": {
+    "id": "260",
+    "tk": "Bir gezekde iň köp {max ağırlık} kabul edilýär.",
+    "ru": "За один раз принимается не более {max ağırlık}.",
+    "en": "At most {max ağırlık} is accepted at once."
+  },
+  "Tema": {
+    "id": "261",
+    "tk": "Tema",
+    "ru": "Тема",
+    "en": "Theme"
+  },
+  "Teslimat": {
+    "id": "262",
+    "tk": "Tabşyryş",
+    "ru": "Доставка",
+    "en": "Delivery"
+  },
+  "Teslimat kaydedilemedi; tekrar deneyin.": {
+    "id": "263",
+    "tk": "Tabşyryş ýatda saklanyp bilmedi; gaýtadan synanyň.",
+    "ru": "Не удалось сохранить доставку; попробуйте снова.",
+    "en": "Delivery could not be saved; please try again."
+  },
+  "Teslimat kayıtları, puan oranları ve aktif profil kalıcı olarak silinir. Bu işlem geri alınamaz. Devam edilsin mi?": {
+    "id": "264",
+    "tk": "Tabşyryş ýazgylary, bal nyrhlary we işjeň profil hemişelik pozular. Bu amaly yzyna gaýtaryp bolmaýar. Dowam edilmelimi?",
+    "ru": "Записи доставок, коэффициенты баллов и активный профиль будут удалены безвозвратно. Это действие нельзя отменить. Продолжить?",
+    "en": "Delivery records, point rates, and the active profile will be permanently deleted. This action cannot be undone. Continue?"
+  },
+  "Teslimat Tamamlandı": {
+    "id": "265",
+    "tk": "Tabşyryş tamamlandy",
+    "ru": "Доставка завершена",
+    "en": "Delivery Completed"
+  },
+  "Toplam ağırlık": {
+    "id": "266",
+    "tk": "Jemi agram",
+    "ru": "Общий вес",
+    "en": "Total weight"
+  },
+  "Toplam: {ağırlık}": {
+    "id": "267",
+    "tk": "Jemi: {ağırlık}",
+    "ru": "Итого: {ağırlık}",
+    "en": "Total: {ağırlık}"
+  },
+  "Toplama Noktası": {
+    "id": "268",
+    "tk": "Ýygnama nokady",
+    "ru": "Пункт сбора",
+    "en": "Collection Point"
+  },
+  "Toplama noktası": {
+    "id": "269",
+    "tk": "Ýygnama nokady",
+    "ru": "Пункт сбора",
+    "en": "Collection point"
+  },
+  "Toplama noktası (örn. Okul Bahçesi)": {
+    "id": "270",
+    "tk": "Ýygnama nokady (mysal üçin, mekdebiň howlusy)",
+    "ru": "Пункт сбора (например, школьный двор)",
+    "en": "Collection point (e.g., School Yard)"
+  },
+  "Toplama noktası belirtilmedi": {
+    "id": "271",
+    "tk": "Ýygnama nokady görkezilmedi",
+    "ru": "Пункт сбора не указан",
+    "en": "Collection point not specified"
+  },
+  "Tüm veriler silinecek": {
+    "id": "272",
+    "tk": "Ähli maglumatlar pozular",
+    "ru": "Все данные будут удалены",
+    "en": "All data will be deleted"
+  },
+  "Tüm veriler sıfırlandı.": {
+    "id": "273",
+    "tk": "Ähli maglumatlar nollandy.",
+    "ru": "Все данные сброшены.",
+    "en": "All data has been reset."
+  },
+  "Tüm verileri sıfırla": {
+    "id": "274",
+    "tk": "Ähli maglumatlary nolla",
+    "ru": "Сбросить все данные",
+    "en": "Reset all data"
+  },
+  "Tümü": {
+    "id": "275",
+    "tk": "Hemmesi",
+    "ru": "Все",
+    "en": "All"
+  },
+  "Varsayılanlara dön": {
+    "id": "276",
+    "tk": "Başlangyç sazlamalara dolan",
+    "ru": "Сбросить по умолчанию",
+    "en": "Reset to Defaults"
+  },
+  "Veri yok.": {
+    "id": "277",
+    "tk": "Maglumat ýok.",
+    "ru": "Нет данных.",
+    "en": "No data."
+  },
+  "Yedek dosyası cihazda kaydedildi: {dosya yolu}": {
+    "id": "278",
+    "tk": "Ätiýaçlyk nusga faýly enjamda ýatda saklandy: {dosya yolu}",
+    "ru": "Файл резервной копии сохранён на устройстве: {dosya yolu}",
+    "en": "Backup file saved on device: {dosya yolu}"
+  },
+  "Yedek JSON içeriğini buraya yapıştırın…": {
+    "id": "279",
+    "tk": "Ätiýaçlyk nusganyň JSON mazmunyny şu ýere goýuň…",
+    "ru": "Вставьте сюда содержимое JSON-копии…",
+    "en": "Paste backup JSON content here…"
+  },
+  "Yedek kaydedildi": {
+    "id": "280",
+    "tk": "Ätiýaçlyk nusga ýatda saklandy",
+    "ru": "Резервная копия сохранена",
+    "en": "Backup saved"
+  },
+  "Yedek ve taşıma": {
+    "id": "281",
+    "tk": "Ätiýaçlyk nusga we geçiriş",
+    "ru": "Резервная копия и перенос",
+    "en": "Backup and Transfer"
+  },
+  "Yeni Teslimat": {
+    "id": "282",
+    "tk": "Täze tabşyryş",
+    "ru": "Новая доставка",
+    "en": "New Delivery"
+  },
+  "{atık türü} oranı güncellendi. Eski teslimatlar etkilenmez.": {
+    "id": "283",
+    "tk": "{atık türü} üçin gatnaşyk täzelendi. Öňki tabşyryşlara täsir etmez.",
+    "ru": "Коэффициент для {atık türü} обновлён. Старые доставки не затронуты.",
+    "en": "Rate for {atık türü} updated. Past deliveries are not affected."
+  },
+  "{sayı} kayıt içe aktarıldı.": {
+    "id": "284",
+    "tk": "{sayı} ýazgy import edildi.",
+    "ru": "Импортировано записей: {sayı}.",
+    "en": "{sayı} records imported."
+  },
+  "Çar": {
+    "id": "285",
+    "tk": "Çar",
+    "ru": "Ср",
+    "en": "Wed"
+  },
+  "Önce atık türünü seçin.": {
+    "id": "286",
+    "tk": "Ilki galyndynyň görnüşini saýlaň.",
+    "ru": "Сначала выберите тип отходов.",
+    "en": "Select a waste type first."
+  },
+  "Öğrenci adı veya ID ara…": {
+    "id": "287",
+    "tk": "Okuwçynyň ady ýa-da ID-si boýunça gözle…",
+    "ru": "Поиск по имени или ID ученика…",
+    "en": "Search by student name or ID…"
+  },
+  "Öğrenci Doğrulandı": {
+    "id": "288",
+    "tk": "Okuwçy tassyklandy",
+    "ru": "Ученик подтверждён",
+    "en": "Student Verified"
+  },
+  "Öğrenci EcoPoint uygulamasında \"QR ile Puan Al\" butonundan bu kodu okutmalı.": {
+    "id": "289",
+    "tk": "Okuwçy EcoPoint programmasyndaky «QR arkaly bal al» düwmesi arkaly bu kody okatmaly.",
+    "ru": "Ученик должен отсканировать этот код в приложении EcoPoint кнопкой «Получить баллы по QR».",
+    "en": "The student must scan this code in the EcoPoint app using the \"Get Points via QR\" button."
+  },
+  "Öğrenci QR Okut": {
+    "id": "290",
+    "tk": "Okuwçynyň QR koduny oka",
+    "ru": "Сканировать QR ученика",
+    "en": "Scan Student QR"
+  },
+  "Öğrencinin EcoPoint uygulamasındaki kimlik QR kodunu kutucuğun içine tutun. Yalnızca öğrenci QR kabul edilir.": {
+    "id": "291",
+    "tk": "Okuwçynyň EcoPoint programmasyndaky şahsyýet QR koduny çarçuwanyň içine tutuň. Diňe okuwçynyň QR kody kabul edilýär.",
+    "ru": "Наведите QR-код ученика из приложения EcoPoint в рамку. Принимается только QR-код ученика.",
+    "en": "Hold the student's identity QR code from the EcoPoint app inside the frame. Only student QR codes are accepted."
+  },
+  "Şişe, poşet ve plastik kaplar": {
+    "id": "292",
+    "tk": "Çüýşeler, paketler we plastmassa gaplar",
+    "ru": "Бутылки, пакеты и пластиковые контейнеры",
+    "en": "Bottles, bags and plastic containers"
+  }
+}

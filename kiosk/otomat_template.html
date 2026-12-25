@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>EcoCollect Otomat</title>
+<style>
+  :root{
+    --primary:#38B2F6;
+    --primary-dark:#1C7DD6;
+    --accent:#22C55E;
+    --bg:#F0F9FF;
+    --card:#FFFFFF;
+    --text:#16324F;
+    --muted:#6C8AA3;
+    --line:#D9ECF9;
+    --soft:#DFF3FE;
+    --warn:#F59E0B;
+    --radius:28px;
+    --shadow:0 18px 40px rgba(28,125,214,.12);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;height:100%;}
+  body{overflow-x:hidden;}
+  body{
+    font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    color:var(--text);
+    background:
+      radial-gradient(circle at 8% 12%, rgba(56,178,246,.16), transparent 34%),
+      radial-gradient(circle at 92% 88%, rgba(34,197,94,.14), transparent 36%),
+      linear-gradient(160deg,#F7FCFF 0%, var(--bg) 55%, #E6F6FF 100%);
+    overflow:hidden;
+    user-select:none;
+  }
+  .app{height:100dvh;display:flex;flex-direction:column;min-width:0;}
+  header{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:20px 34px 16px;gap:16px;flex-shrink:0;
+  }
+  .brand{display:flex;align-items:center;gap:14px;min-width:0;}
+  .logo{
+    width:58px;height:58px;border-radius:18px;flex-shrink:0;
+    background:linear-gradient(145deg,var(--primary),var(--primary-dark));
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 10px 22px rgba(28,125,214,.32);
+  }
+  .logo svg{width:36px;height:36px;}
+  .brand-text h1{margin:0;font-size:26px;font-weight:900;letter-spacing:-.3px;line-height:1.1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .brand-text p{margin:2px 0 0;font-size:14px;color:var(--muted);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .lang-switch{display:flex;gap:6px;background:#fff;border:1px solid var(--line);padding:5px;border-radius:16px;box-shadow:0 6px 16px rgba(28,125,214,.08);}
+  .lang-switch button{
+    border:0;background:transparent;color:var(--muted);font-weight:800;font-size:14px;
+    padding:9px 15px;border-radius:11px;cursor:pointer;transition:.18s;font-family:inherit;
+  }
+  .lang-switch button.active{background:linear-gradient(145deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:0 6px 14px rgba(28,125,214,.28);}
+
+  main{flex:1;min-height:0;padding:0 34px 28px;display:flex;min-width:0;}
+  .stage{flex:1;min-height:0;display:grid;grid-template-columns:1.08fr .92fr;gap:24px;width:100%;min-width:0;}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);min-height:0;min-width:0;
+  }
+
+  /* ---------- Insertion zone ---------- */
+  .zone-card{padding:22px;display:flex;flex-direction:column;}
+  .zone{
+    position:relative;flex:1;min-height:0;border-radius:24px;
+    border:3px dashed #9AD3F8;
+    background:
+      radial-gradient(circle at 50% 42%, rgba(56,178,246,.14), transparent 58%),
+      linear-gradient(180deg,#F8FDFF,#EAF7FF);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:14px;text-align:center;padding:24px;cursor:pointer;overflow:hidden;
+    transition:border-color .2s, transform .15s, background .2s;
+  }
+  .zone:active{transform:scale(.992);}
+  .zone.scanning{border-style:solid;border-color:var(--primary);cursor:progress;}
+  .zone-ring{
+    position:relative;width:150px;height:150px;border-radius:50%;
+    background:linear-gradient(145deg,#E8F6FF,#D3EEFF);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:inset 0 0 0 8px rgba(255,255,255,.7), 0 16px 34px rgba(28,125,214,.16);
+    animation:breathe 2.6s ease-in-out infinite;
+  }
+  .zone-ring svg{width:78px;height:78px;}
+  @keyframes breathe{0%,100%{transform:scale(1);}50%{transform:scale(1.045);}}
+  .zone h2{margin:4px 0 0;font-size:clamp(24px,2.6vw,36px);font-weight:900;letter-spacing:-.5px;max-width:560px;}
+  .zone .hint{margin:0;font-size:clamp(14px,1.3vw,18px);color:var(--muted);font-weight:600;max-width:480px;}
+  .zone .tap-pill{
+    margin-top:6px;display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--line);color:var(--primary-dark);
+    padding:10px 18px;border-radius:999px;font-weight:800;font-size:14px;
+    box-shadow:0 8px 18px rgba(28,125,214,.1);
+  }
+  .pulse-dot{width:9px;height:9px;border-radius:50%;background:var(--accent);animation:pulse 1.4s infinite;}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5);}70%{box-shadow:0 0 0 10px rgba(34,197,94,0);}100%{box-shadow:0 0 0 0 rgba(34,197,94,0);}}
+
+  /* ---------- Draggable product shelf ---------- */
+  .shelf-head{
+    display:flex;align-items:baseline;justify-content:space-between;gap:10px;
+    margin:14px 4px 8px;
+  }
+  .shelf-head .shelf-title{font-size:14px;font-weight:900;color:var(--text);letter-spacing:.2px;}
+  .shelf-head .shelf-sub{font-size:12px;color:var(--muted);font-weight:700;}
+  .product-shelf{
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;
+  }
+  .product-tile{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+    padding:12px 6px 10px;border:2px solid #DCEEFB;border-radius:16px;background:#fff;
+    color:var(--text);cursor:grab;user-select:none;touch-action:none;
+    transition:transform .15s, border-color .15s, box-shadow .15s, background .15s;
+    box-shadow:0 4px 10px rgba(28,125,214,.06);font-family:inherit;
+  }
+  .product-tile:hover,.product-tile:focus-visible{
+    border-color:var(--primary);transform:translateY(-2px);
+    box-shadow:0 10px 22px rgba(28,125,214,.14);outline:none;
+  }
+  .product-tile:active{cursor:grabbing;transform:scale(.97);}
+  .product-tile .p-emoji{font-size:30px;line-height:1;filter:drop-shadow(0 4px 6px rgba(28,125,214,.16));}
+  .product-tile .p-name{font-size:12px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;}
+  .product-tile .p-rate{font-size:10px;font-weight:700;color:var(--muted);white-space:nowrap;}
+  .zone.dragover{
+    border-color:var(--accent);border-style:solid;
+    background:
+      radial-gradient(circle at 50% 42%, rgba(34,197,94,.2), transparent 60%),
+      linear-gradient(180deg,#F5FFF9,#E6FAEF);
+    transform:scale(1.008);
+  }
+  .product-ghost{
+    position:fixed;z-index:9999;pointer-events:none;opacity:.92;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+    background:#fff;border:2px solid var(--primary);border-radius:16px;
+    box-shadow:0 18px 40px rgba(28,125,214,.28);transform:scale(1.06) rotate(-2deg);
+  }
+
+  /* scanning overlay */
+  .scan-overlay{
+    position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+    background:linear-gradient(180deg,rgba(240,249,255,.94),rgba(223,243,254,.96));z-index:4;
+  }
+  .zone.scanning .scan-overlay{display:flex;}
+  .scan-visual{position:relative;width:170px;height:170px;display:flex;align-items:center;justify-content:center;}
+  .scan-spinner{
+    position:absolute;inset:0;border-radius:50%;
+    border:6px solid rgba(56,178,246,.18);border-top-color:var(--primary);border-right-color:var(--primary-dark);
+    animation:spin 1s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg);}}
+  .scan-emoji{font-size:64px;filter:drop-shadow(0 8px 12px rgba(28,125,214,.25));}
+  .scan-line{
+    position:absolute;left:10%;right:10%;height:5px;border-radius:999px;
+    background:linear-gradient(90deg,transparent,var(--primary),transparent);
+    box-shadow:0 0 18px rgba(56,178,246,.9);animation:scanmove 1.1s ease-in-out infinite alternate;
+  }
+  @keyframes scanmove{from{top:16%;}to{top:82%;}}
+  .scan-title{font-size:26px;font-weight:900;color:var(--primary-dark);}
+  .scan-sub{font-size:15px;color:var(--muted);font-weight:600;margin-top:-8px;}
+
+  /* detected toast */
+  .toast{
+    position:absolute;top:18px;left:50%;transform:translate(-50%,-24px);opacity:0;pointer-events:none;
+    display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);
+    padding:10px 18px 10px 12px;border-radius:999px;box-shadow:0 12px 26px rgba(28,125,214,.2);
+    font-weight:800;font-size:16px;z-index:6;transition:.28s ease;white-space:nowrap;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .toast .t-emoji{font-size:24px;}
+  .toast .t-pts{color:var(--accent);font-weight:900;}
+
+  /* ---------- Items panel ---------- */
+  .items-card{display:flex;flex-direction:column;overflow:hidden;}
+  .items-head{display:flex;align-items:center;justify-content:space-between;padding:22px 24px 12px;flex-shrink:0;}
+  .items-head h3{margin:0;font-size:20px;font-weight:900;}
+  .count-badge{background:var(--soft);color:var(--primary-dark);font-weight:900;font-size:13px;padding:6px 12px;border-radius:999px;}
+  .items-list{flex:1;min-height:0;overflow-y:auto;padding:4px 18px 8px;display:flex;flex-direction:column;gap:10px;}
+  .items-list::-webkit-scrollbar{width:6px;}
+  .items-list::-webkit-scrollbar-thumb{background:#CFE8F8;border-radius:999px;}
+  .empty{
+    flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+    color:var(--muted);text-align:center;padding:20px 26px;font-weight:600;font-size:15px;line-height:1.45;
+  }
+  .empty .e-ico{font-size:44px;opacity:.7;}
+  .item-row{
+    display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:18px;
+    background:#F8FCFF;border:1px solid #E4F3FD;animation:rowin .32s cubic-bezier(.2,.9,.3,1.2);
+  }
+  @keyframes rowin{from{opacity:0;transform:translateY(10px) scale(.97);}to{opacity:1;transform:none;}}
+  .mat-ico{
+    width:50px;height:50px;border-radius:16px;display:flex;align-items:center;justify-content:center;
+    font-size:27px;flex-shrink:0;
+  }
+  .mat-ico.plastic{background:#DBEAFE;}
+  .mat-ico.paper{background:#FFEDD5;}
+  .mat-ico.cardboard{background:#F3E4D7;}
+  .mat-ico.metal{background:#E5E7EB;}
+  .mat-ico.glass{background:#CCFBF1;}
+  .item-info{flex:1;min-width:0;}
+  .item-name{font-weight:900;font-size:16px;display:flex;align-items:center;gap:8px;}
+  .qty{background:var(--soft);color:var(--primary-dark);font-size:12px;font-weight:900;padding:2px 8px;border-radius:999px;}
+  .item-meta{font-size:13px;color:var(--muted);font-weight:700;margin-top:2px;}
+  .item-pts{font-weight:900;font-size:17px;color:var(--primary-dark);white-space:nowrap;}
+  .item-remove{
+    border:0;background:#FFE4E6;color:#B91C1C;width:32px;height:32px;border-radius:11px;
+    font-size:17px;font-weight:900;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center;
+    transition:.15s;font-family:inherit;
+  }
+  .item-remove:active{transform:scale(.9);}
+
+  .items-foot{border-top:1px solid var(--line);padding:16px 22px 20px;flex-shrink:0;background:#FCFEFF;}
+  .totals{display:flex;gap:12px;margin-bottom:14px;}
+  .total-box{flex:1;border-radius:18px;padding:12px 16px;display:flex;flex-direction:column;gap:2px;}
+  .total-box.weight{background:#F1F9FF;border:1px solid #DCEFFC;}
+  .total-box.points{background:linear-gradient(145deg,#E9FBF0,#D8F7E4);border:1px solid #BDEFD0;}
+  .total-label{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.4px;}
+  .total-box.points .total-label{color:#15803D;}
+  .total-value{font-size:26px;font-weight:900;line-height:1.15;}
+  .total-box.points .total-value{color:#15803D;}
+  .confirm-btn{
+    width:100%;border:0;border-radius:18px;padding:18px 20px;cursor:pointer;font-family:inherit;
+    background:linear-gradient(145deg,var(--primary),var(--primary-dark));color:#fff;
+    font-size:19px;font-weight:900;letter-spacing:.1px;
+    box-shadow:0 12px 24px rgba(28,125,214,.3);transition:.18s;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+  }
+  .confirm-btn:active{transform:scale(.985);}
+  .confirm-btn:disabled{background:#D7E7F2;color:#93AEC2;box-shadow:none;cursor:not-allowed;}
+  .link-btn{
+    border:0;background:transparent;color:var(--muted);font-weight:800;font-size:14px;
+    padding:10px;border-radius:12px;cursor:pointer;font-family:inherit;width:100%;margin-top:6px;
+  }
+  .link-btn:hover{color:var(--primary-dark);}
+
+  /* ---------- Receipt view ---------- */
+  .receipt-wrap{flex:1;min-height:0;display:none;width:100%;min-width:0;}
+  .receipt-wrap.show{display:flex;}
+  .receipt-card{flex:1;min-height:0;display:grid;grid-template-columns:.95fr 1.05fr;gap:0;overflow:hidden;min-width:0;}
+  .qr-side{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+    padding:26px;background:linear-gradient(170deg,#F3FAFF,#E4F5FF);border-right:1px solid var(--line);min-width:0;
+  }
+  .qr-frame{
+    background:#fff;border-radius:26px;padding:18px;border:1px solid var(--line);
+    box-shadow:0 18px 38px rgba(28,125,214,.16);display:flex;align-items:center;justify-content:center;
+    animation:qrin .45s cubic-bezier(.2,.9,.3,1.25);
+  }
+  @keyframes qrin{from{opacity:0;transform:scale(.9);}to{opacity:1;transform:none;}}
+  #qrCanvas{display:block;width:min(52vh,460px);height:min(52vh,460px);max-width:74vw;max-height:74vw;border-radius:8px;image-rendering:pixelated;}
+  .qr-note{
+    max-width:470px;text-align:center;font-size:15px;line-height:1.5;color:var(--muted);font-weight:600;
+  }
+  .receipt-side{padding:22px 26px;display:flex;flex-direction:column;min-height:0;min-width:0;overflow-y:auto;}
+  .success-badge{
+    width:52px;height:52px;border-radius:50%;background:linear-gradient(145deg,#4ADE80,#22C55E);
+    display:flex;align-items:center;justify-content:center;box-shadow:0 12px 24px rgba(34,197,94,.32);
+    animation:pop .45s cubic-bezier(.2,.9,.3,1.4);
+  }
+  @keyframes pop{from{transform:scale(.4);opacity:0;}to{transform:scale(1);opacity:1;}}
+  .success-badge svg{width:28px;height:28px;}
+  .receipt-side h2{margin:10px 0 2px;font-size:clamp(24px,2.4vw,32px);font-weight:900;letter-spacing:-.4px;}
+  .receipt-side .sub{margin:0;color:var(--muted);font-weight:700;font-size:15px;}
+  .points-hero{
+    margin:12px 0 10px;border-radius:18px;padding:11px 18px;
+    background:linear-gradient(145deg,#E9FBF0,#D5F6E2);border:1px solid #BDEFD0;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+  }
+  .points-hero .ph-label{font-size:13px;font-weight:800;color:#15803D;text-transform:uppercase;letter-spacing:.4px;}
+  .points-hero .ph-val{font-size:38px;font-weight:900;color:#15803D;line-height:1.05;}
+  .points-hero .star{font-size:36px;}
+  .summary-rows{display:flex;flex-direction:column;gap:6px;margin-bottom:8px;}
+  .sum-row{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:12px;background:#F8FCFF;border:1px solid #E7F4FD;font-weight:800;font-size:15px;}
+  .sum-row .s-emoji{font-size:21px;}
+  .sum-row .s-name{flex:1;}
+  .sum-row .s-kg{color:var(--muted);font-weight:700;font-size:14px;}
+  .sum-row .s-pts{color:var(--primary-dark);font-weight:900;}
+  .sum-total{display:flex;justify-content:space-between;font-weight:900;font-size:17px;padding:0 4px 8px;}
+  .tx-id{font-size:13px;color:var(--muted);font-weight:700;word-break:break-all;margin-bottom:10px;background:#F4FAFF;padding:8px 11px;border-radius:10px;border:1px dashed #CBE6F8;}
+  .receipt-actions{margin-top:auto;display:flex;flex-direction:column;gap:4px;}
+  .receipt-actions .confirm-btn{padding:14px 18px;font-size:17px;}
+
+  /* ---------- Demo modal ---------- */
+  .modal-backdrop{
+    position:fixed;inset:0;background:rgba(10,37,64,.45);backdrop-filter:blur(3px);
+    display:none;align-items:center;justify-content:center;z-index:50;padding:20px;
+  }
+  .modal-backdrop.show{display:flex;}
+  .modal{
+    width:min(560px,94vw);background:#fff;border-radius:28px;padding:26px;box-shadow:0 30px 70px rgba(10,37,64,.35);
+    animation:modalin .22s ease;
+  }
+  @keyframes modalin{from{opacity:0;transform:translateY(14px) scale(.97);}to{opacity:1;transform:none;}}
+  .modal h3{margin:0 0 4px;font-size:22px;font-weight:900;}
+  .modal p{margin:0 0 16px;color:var(--muted);font-weight:600;font-size:14px;}
+  .demo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:16px;}
+  .demo-btn{
+    border:1px solid var(--line);background:#F8FCFF;border-radius:18px;padding:14px 12px;cursor:pointer;
+    display:flex;flex-direction:column;align-items:center;gap:6px;font-family:inherit;color:var(--text);
+    font-weight:800;font-size:15px;transition:.15s;
+  }
+  .demo-btn:hover{border-color:var(--primary);background:#EDF8FF;transform:translateY(-2px);}
+  .demo-btn .d-emoji{font-size:30px;}
+  .demo-btn small{color:var(--muted);font-weight:700;font-size:12px;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px){
+    body{overflow:auto;}
+    .app{height:auto;min-height:100dvh;}
+    header{padding:14px 16px 10px;}
+    .brand-text h1{font-size:20px;}
+    .brand-text p{font-size:12px;}
+    .logo{width:46px;height:46px;border-radius:14px;}
+    .logo svg{width:28px;height:28px;}
+    .lang-switch button{padding:8px 10px;font-size:13px;}
+    main{padding:0 14px 18px;}
+    .stage{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(300px,auto) auto;gap:14px;}
+    .zone{min-height:300px;}
+    .receipt-card{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;overflow:visible;}
+    .qr-side{border-right:0;border-bottom:1px solid var(--line);padding:20px;}
+    #qrCanvas{width:min(82vw,430px);height:min(82vw,430px);}
+    .receipt-side{padding:20px;}
+    .zone h2{font-size:24px;}
+  }
+  @media (max-height: 700px) and (min-width: 901px){
+    header{padding:12px 26px 8px;}
+    main{padding:0 26px 18px;}
+    .logo{width:48px;height:48px;}
+    .zone-ring{width:118px;height:118px;}
+    .zone-ring svg{width:60px;height:60px;}
+    .zone h2{font-size:28px;}
+    .items-head{padding:16px 20px 8px;}
+    .items-foot{padding:12px 18px 14px;}
+    .confirm-btn{padding:14px 18px;font-size:17px;}
+    #qrCanvas{width:min(46vh,380px);height:min(46vh,380px);}
+  }
+  @media (max-width: 720px){
+    .product-shelf{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .shelf-head .shelf-sub{display:none;}
+    .product-tile{padding:10px 4px 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M12 4.2c3.4 0 6.3 2.1 7.5 5.1" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M19.6 5.9v3.8h-3.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12 19.8c-3.4 0-6.3-2.1-7.5-5.1" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M4.4 18.1v-3.8h3.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12 9.2c-2.4 1.8-3.2 4.1-1.6 6.1 1.5 1.8 4.2 1.4 5.1-.5-1.9.2-3-.7-3.1-2.4-.1-1.2-.1-2.1-.4-3.2z" fill="#7BE495"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1 id="appTitle">EcoCollect Otomat</h1>
+        <p id="appTagline">Galyndy taşla, bal gazan!</p>
+      </div>
+    </div>
+    <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+      <button data-lang="tk">TK</button>
+      <button data-lang="ru">RU</button>
+      <button data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- MAIN STAGE -->
+    <div class="stage" id="stage">
+      <section class="card zone-card">
+        <div class="zone" id="insertZone" role="button" tabindex="0" aria-live="polite">
+          <div class="toast" id="toast">
+            <span class="t-emoji" id="toastEmoji">🧴</span>
+            <span id="toastText"></span>
+            <span class="t-pts" id="toastPts"></span>
+          </div>
+          <div class="zone-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M7 8.5V6.8C7 5.8 7.8 5 8.8 5h6.4c1 0 1.8.8 1.8 1.8v1.7" stroke="#1C7DD6" stroke-width="1.9" stroke-linecap="round"/>
+              <rect x="4.5" y="8.5" width="15" height="11" rx="2.6" stroke="#1C7DD6" stroke-width="1.9"/>
+              <path d="M12 11.4c-1.8 1.4-2.4 3-1.2 4.5 1.1 1.3 3.1 1 3.8-.4-1.4.1-2.2-.5-2.3-1.8-.1-.9-.1-1.6-.3-2.3z" fill="#22C55E"/>
+              <path d="M9 17.2h6" stroke="#38B2F6" stroke-width="1.9" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h2 id="insertTitle">Galyndyňyzy şu ýere goýuň</h2>
+          <p class="hint" id="insertHint">Analiz we agram awtomatik kesgitlenýär</p>
+          <div class="tap-pill"><span class="pulse-dot"></span><span id="tapPill">Galydy goýmak üçin basyň</span></div>
+
+          <div class="scan-overlay" id="scanOverlay">
+            <div class="scan-visual">
+              <div class="scan-spinner"></div>
+              <div class="scan-emoji" id="scanEmoji">♻️</div>
+              <div class="scan-line"></div>
+            </div>
+            <div class="scan-title" id="scanTitle">Analiz edilýär…</div>
+            <div class="scan-sub" id="scanSub">Görnüşi we agramy kesgitlenýär</div>
+          </div>
+        </div>
+
+        <div class="shelf-head">
+          <span class="shelf-title" id="shelfTitle">Gaýtadan işleýän önümler</span>
+          <span class="shelf-sub" id="shelfHint">Süýräp goýuň ýa-da basyň</span>
+        </div>
+        <div class="product-shelf" id="productShelf" aria-label="Recyclable products"></div>
+      </section>
+
+      <section class="card items-card">
+        <div class="items-head">
+          <h3 id="itemsTitle">Goşulan galyndylar</h3>
+          <span class="count-badge" id="countBadge">0</span>
+        </div>
+        <div class="items-list" id="itemsList"></div>
+        <div class="items-foot">
+          <div class="totals">
+            <div class="total-box weight">
+              <span class="total-label" id="totalWeightLabel">Jemi agram</span>
+              <span class="total-value" id="totalWeightVal">0,00 kg</span>
+            </div>
+            <div class="total-box points">
+              <span class="total-label" id="totalPointsLabel">Jemi bal</span>
+              <span class="total-value" id="totalPointsVal">0</span>
+            </div>
+          </div>
+          <button class="confirm-btn" id="confirmBtn" disabled>
+            <span>✓</span><span id="confirmText">Tassykla we QR kody görkez</span>
+          </button>
+          <button class="link-btn" id="clearBtn" style="display:none"></button>
+        </div>
+      </section>
+    </div>
+
+    <!-- RECEIPT -->
+    <div class="receipt-wrap" id="receiptWrap">
+      <section class="card receipt-card">
+        <div class="qr-side">
+          <div class="qr-frame"><canvas id="qrCanvas"></canvas></div>
+          <div class="qr-note" id="qrNote"></div>
+        </div>
+        <div class="receipt-side">
+          <div class="success-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.4 4.3L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h2 id="receiptTitle">Tabşyryş tassyklandy!</h2>
+          <p class="sub" id="receiptSubtitle"></p>
+          <div class="points-hero">
+            <div>
+              <div class="ph-label" id="heroLabel">Jemi bal</div>
+              <div class="ph-val" id="heroPoints">+0</div>
+            </div>
+            <div class="star">⭐</div>
+          </div>
+          <div class="summary-rows" id="summaryRows"></div>
+          <div class="sum-total"><span id="sumWeightLabel">Jemi agram</span><span id="sumWeightVal"></span></div>
+          <div class="tx-id" id="txId"></div>
+          <div class="receipt-actions">
+            <button class="confirm-btn" id="newTxBtn"><span>↺</span><span id="newTxText"></span></button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<!-- DEMO MODAL -->
+<div class="modal-backdrop" id="demoBackdrop">
+  <div class="modal" role="dialog" aria-modal="true">
+    <h3 id="demoTitle"></h3>
+    <p id="demoHint"></p>
+    <div class="demo-grid" id="demoGrid"></div>
+    <button class="link-btn" id="demoCancel" style="background:#F1F8FD;"></button>
+  </div>
+</div>
+
+<script>
+/*__QRCODE_LIB__*/
+</script>
+<script>
+(function(){
+  "use strict";
+
+  var RATES = { plastic: 100, paper: 80, cardboard: 60, metal: 120, glass: 50 };
+  var WEIGHT_RANGE = { plastic: [20, 60], paper: [30, 100], cardboard: [100, 400], metal: [15, 40], glass: [150, 450] };
+  var PICK_WEIGHTS = { plastic: 30, paper: 25, cardboard: 18, metal: 14, glass: 13 };
+  var ORDER = ['plastic', 'paper', 'cardboard', 'metal', 'glass'];
+  var EMOJI = { plastic: '🧴', paper: '📄', cardboard: '📦', metal: '🥫', glass: '🍾' };
+  var MAT_NAME = {
+    plastic: { tk: 'Plastmassa', ru: 'Пластик', en: 'Plastic' },
+    paper: { tk: 'Kagyz', ru: 'Бумага', en: 'Paper' },
+    cardboard: { tk: 'Karton', ru: 'Картон', en: 'Cardboard' },
+    metal: { tk: 'Metal', ru: 'Металл', en: 'Metal' },
+    glass: { tk: 'Aýna', ru: 'Стекло', en: 'Glass' }
+  };
+
+  var I18N = {
+    tk: {
+      appTitle: 'EcoCollect Otomat',
+      appTagline: 'Galyndy taşla, bal gazan!',
+      insertTitle: 'Galyndyňyzy şu ýere goýuň',
+      insertHint: 'Analiz we agram awtomatik kesgitlenýär',
+      tapPill: 'Galyndy goýmak üçin basyň',
+      shelfTitle: 'Gaýtadan işleýän önümler',
+      shelfHint: 'Süýräp goýuň ýa-da basyň',
+      analyzing: 'Analiz edilýär…',
+      analyzingSub: 'Görnüşi we agramy kesgitlenýär',
+      detected: '{material} kesgitlendi',
+      itemsTitle: 'Goşulan galyndylar',
+      empty: 'Entek galyndy goşulmady. Ýokardaky ýere galyndy goýuň.',
+      totalWeight: 'Jemi agram',
+      totalPoints: 'Jemi bal',
+      confirm: 'Tassykla we QR kody görkez',
+      clear: 'Arassala',
+      receiptTitle: 'Tabşyryş tassyklandy!',
+      receiptSubtitle: 'QR kody EcoPoint programmasynda okadyňyz',
+      qrNote: 'Bu QR kod bir gezek okatmak üçin niýetlenen. EcoPoint programmasynda «QR kody oka» düwmesi bilen okadyňyz.',
+      newTx: 'Täze tabşyryş',
+      demoTitle: 'Demo: haýsy material goşulsyn?',
+      demoHint: 'Uzak basyp saýlap bolýar. Adaty basmak tötänleýin material goşýar.',
+      cancel: 'Ýatyr',
+      itemCount: '{n} sany',
+      txId: 'Amalyň belgisi',
+      scanAgainNote: 'QR kod diňe bir gezek hasaba alynýar.'
+    },
+    ru: {
+      appTitle: 'EcoCollect Автомат',
+      appTagline: 'Сдай вторсырьё — получай баллы!',
+      insertTitle: 'Положите вторсырьё сюда',
+      insertHint: 'Анализ и взвешивание происходят автоматически',
+      tapPill: 'Нажмите, чтобы добавить предмет',
+      shelfTitle: 'Перерабатываемые предметы',
+      shelfHint: 'Перетащите сюда или нажмите',
+      analyzing: 'Анализ…',
+      analyzingSub: 'Определяем тип и вес',
+      detected: 'Определено: {material}',
+      itemsTitle: 'Добавленное сырьё',
+      empty: 'Пока ничего не добавлено. Положите предмет в область выше.',
+      totalWeight: 'Общий вес',
+      totalPoints: 'Всего баллов',
+      confirm: 'Подтвердить и показать QR-код',
+      clear: 'Очистить',
+      receiptTitle: 'Сдача подтверждена!',
+      receiptSubtitle: 'Отсканируйте QR-код в приложении EcoPoint',
+      qrNote: 'QR-код предназначен для однократного сканирования. Отсканируйте его в EcoPoint кнопкой «Сканировать QR».',
+      newTx: 'Новая операция',
+      demoTitle: 'Демо: какой материал добавить?',
+      demoHint: 'Долгое нажатие открывает выбор. Обычное нажатие добавляет случайный материал.',
+      cancel: 'Отмена',
+      itemCount: '{n} шт.',
+      txId: 'Номер операции',
+      scanAgainNote: 'QR-код засчитывается только один раз.'
+    },
+    en: {
+      appTitle: 'EcoCollect Kiosk',
+      appTagline: 'Recycle and earn points!',
+      insertTitle: 'Place your recyclables here',
+      insertHint: 'Analysis and weighing happen automatically',
+      tapPill: 'Tap to add an item',
+      shelfTitle: 'Recyclable items',
+      shelfHint: 'Drag one here or tap it',
+      analyzing: 'Analyzing…',
+      analyzingSub: 'Detecting type and weight',
+      detected: 'Detected: {material}',
+      itemsTitle: 'Added recyclables',
+      empty: 'Nothing added yet. Place an item in the area above.',
+      totalWeight: 'Total weight',
+      totalPoints: 'Total points',
+      confirm: 'Confirm and show QR code',
+      clear: 'Clear',
+      receiptTitle: 'Drop-off confirmed!',
+      receiptSubtitle: 'Scan the QR code in the EcoPoint app',
+      qrNote: 'This QR code is meant to be scanned once. Scan it in EcoPoint using the "Scan QR" button.',
+      newTx: 'New transaction',
+      demoTitle: 'Demo: which material to add?',
+      demoHint: 'Long-press to choose. A normal tap adds a random material.',
+      cancel: 'Cancel',
+      itemCount: '{n} pcs',
+      txId: 'Transaction ID',
+      scanAgainNote: 'The QR code is credited only once.'
+    }
+  };
+
+  var lang = 'tk';
+  try { var saved = localStorage.getItem('kiosk_lang'); if (saved && I18N[saved]) lang = saved; } catch(e){}
+
+  var state = {
+    items: {},       // material -> {count, grams}
+    busy: false,
+    tx: null
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var toastTimer = null;
+  var analyzeTimer = null;
+  var pendingMaterial = null;
+
+  function t(key, args){
+    var s = (I18N[lang] && I18N[lang][key]) || I18N.tk[key] || key;
+    if (args) { Object.keys(args).forEach(function(k){ s = s.replace('{'+k+'}', args[k]); }); }
+    return s;
+  }
+  function matName(m){ return (MAT_NAME[m] && MAT_NAME[m][lang]) || m; }
+  function sep(){ return lang === 'en' ? '.' : ','; }
+  function formatKg(grams){
+    var kg = grams / 1000;
+    return kg.toFixed(2).replace('.', sep()) + ' kg';
+  }
+  function formatPoints(n){ return String(n); }
+  function linePoints(m, grams){ return Math.round(grams * RATES[m] / 1000); }
+  function randInt(a, b){ return Math.floor(Math.random() * (b - a + 1)) + a; }
+  function pickRandomMaterial(){
+    var total = 0, k;
+    for (k in PICK_WEIGHTS) total += PICK_WEIGHTS[k];
+    var r = Math.random() * total;
+    for (k of ORDER){ r -= PICK_WEIGHTS[k]; if (r <= 0) return k; }
+    return 'plastic';
+  }
+  function uuid(){
+    if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c){
+      var r = Math.random() * 16 | 0, v = c === 'x' ? r : (r & 0x3 | 0x8);
+      return v.toString(16);
+    });
+  }
+  function totals(){
+    var totalGrams = 0, totalPoints = 0, totalCount = 0;
+    ORDER.forEach(function(m){
+      var it = state.items[m];
+      if (it && it.count > 0){
+        totalGrams += it.grams;
+        totalPoints += linePoints(m, it.grams);
+        totalCount += it.count;
+      }
+    });
+    return { grams: totalGrams, points: totalPoints, count: totalCount };
+  }
+
+  /* ---------------- Rendering ---------------- */
+  function applyStaticTexts(){
+    document.documentElement.lang = lang;
+    $('appTitle').textContent = t('appTitle');
+    $('appTagline').textContent = t('appTagline');
+    $('insertTitle').textContent = t('insertTitle');
+    $('insertHint').textContent = t('insertHint');
+    $('tapPill').textContent = t('tapPill');
+    $('scanTitle').textContent = t('analyzing');
+    $('scanSub').textContent = t('analyzingSub');
+    $('itemsTitle').textContent = t('itemsTitle');
+    $('totalWeightLabel').textContent = t('totalWeight');
+    $('totalPointsLabel').textContent = t('totalPoints');
+    $('confirmText').textContent = t('confirm');
+    $('qrNote').textContent = t('qrNote');
+    $('receiptTitle').textContent = t('receiptTitle');
+    $('receiptSubtitle').textContent = t('receiptSubtitle');
+    $('heroLabel').textContent = t('totalPoints');
+    $('sumWeightLabel').textContent = t('totalWeight');
+    $('newTxText').textContent = t('newTx');
+    $('demoTitle').textContent = t('demoTitle');
+    $('demoHint').textContent = t('demoHint');
+    $('demoCancel').textContent = t('cancel');
+    $('shelfTitle').textContent = t('shelfTitle');
+    $('shelfHint').textContent = t('shelfHint');
+    Array.prototype.forEach.call(document.querySelectorAll('#langSwitch button'), function(b){
+      b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+    });
+  }
+
+  function renderItems(){
+    var list = $('itemsList');
+    var tot = totals();
+    $('countBadge').textContent = String(tot.count);
+    $('totalWeightVal').textContent = formatKg(tot.grams);
+    $('totalPointsVal').textContent = formatPoints(tot.points);
+    $('confirmBtn').disabled = tot.count === 0 || state.busy;
+    $('clearBtn').style.display = tot.count > 0 ? 'block' : 'none';
+    $('clearBtn').textContent = t('clear');
+
+    list.innerHTML = '';
+    if (tot.count === 0){
+      var emp = document.createElement('div');
+      emp.className = 'empty';
+      emp.innerHTML = '<div class="e-ico">♻️</div><div></div>';
+      emp.lastChild.textContent = t('empty');
+      list.appendChild(emp);
+      return;
+    }
+    ORDER.forEach(function(m){
+      var it = state.items[m];
+      if (!it || it.count === 0) return;
+      var row = document.createElement('div');
+      row.className = 'item-row';
+      var pts = linePoints(m, it.grams);
+      row.innerHTML =
+        '<div class="mat-ico '+m+'">'+EMOJI[m]+'</div>'+
+        '<div class="item-info">'+
+          '<div class="item-name"><span class="nm"></span><span class="qty"></span></div>'+
+          '<div class="item-meta"></div>'+
+        '</div>'+
+        '<div class="item-pts"></div>'+
+        '<button class="item-remove" type="button" aria-label="remove">−</button>';
+      row.querySelector('.nm').textContent = matName(m);
+      row.querySelector('.qty').textContent = '×' + it.count;
+      row.querySelector('.item-meta').textContent = formatKg(it.grams) + ' · ' + RATES[m] + ' / kg';
+      row.querySelector('.item-pts').textContent = '+' + formatPoints(pts);
+      row.querySelector('.item-remove').addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (state.busy) return;
+        removeMaterial(m);
+      });
+      list.appendChild(row);
+    });
+  }
+
+  /* ---------------- Product shelf (drag & drop) ---------------- */
+  var suppressClick = false;
+  var pointerDrag = null;
+
+  function renderShelfLabels(){
+    Array.prototype.forEach.call(document.querySelectorAll('#productShelf .product-tile'), function(tile){
+      var m = tile.getAttribute('data-material');
+      tile.querySelector('.p-name').textContent = matName(m);
+      tile.querySelector('.p-rate').textContent = RATES[m] + ' / kg';
+      tile.setAttribute('aria-label', matName(m) + ' — ' + RATES[m] + ' / kg');
+    });
+  }
+
+  function buildShelf(){
+    var shelf = $('productShelf');
+    shelf.innerHTML = '';
+    ORDER.forEach(function(m){
+      var tile = document.createElement('button');
+      tile.type = 'button';
+      tile.className = 'product-tile';
+      tile.draggable = true;
+      tile.setAttribute('data-material', m);
+      tile.innerHTML = '<span class="p-emoji"></span><span class="p-name"></span><span class="p-rate"></span>';
+      tile.querySelector('.p-emoji').textContent = EMOJI[m];
+
+      tile.addEventListener('dragstart', function(ev){
+        if (state.busy || state.tx) { ev.preventDefault(); return; }
+        ev.dataTransfer.setData('text/plain', m);
+        ev.dataTransfer.effectAllowed = 'copy';
+        tile.classList.add('dragging');
+      });
+      tile.addEventListener('dragend', function(){
+        tile.classList.remove('dragging');
+        $('insertZone').classList.remove('dragover');
+      });
+      tile.addEventListener('click', function(){
+        if (suppressClick){ suppressClick = false; return; }
+        insertMaterial(m);
+      });
+      tile.addEventListener('pointerdown', function(ev){ startPointerDrag(ev, tile, m); });
+      tile.addEventListener('pointermove', movePointerDrag);
+      tile.addEventListener('pointerup', endPointerDrag);
+      tile.addEventListener('pointercancel', cancelPointerDrag);
+
+      shelf.appendChild(tile);
+    });
+    renderShelfLabels();
+  }
+
+  function isInsideZone(x, y){
+    var r = $('insertZone').getBoundingClientRect();
+    return x >= r.left && x <= r.right && y >= r.top && y <= r.bottom;
+  }
+
+  function startPointerDrag(ev, tile, m){
+    if (ev.pointerType === 'mouse' || state.busy || state.tx) return;
+    ev.preventDefault();
+    var r = tile.getBoundingClientRect();
+    var ghost = tile.cloneNode(true);
+    ghost.classList.add('product-ghost');
+    ghost.classList.remove('dragging');
+    ghost.style.width = r.width + 'px';
+    ghost.style.height = r.height + 'px';
+    ghost.style.left = (ev.clientX - r.width / 2) + 'px';
+    ghost.style.top = (ev.clientY - r.height / 2) + 'px';
+    document.body.appendChild(ghost);
+    pointerDrag = { material: m, ghost: ghost, pointerId: ev.pointerId, moved: false, startX: ev.clientX, startY: ev.clientY };
+    try { tile.setPointerCapture(ev.pointerId); } catch (err) {}
+  }
+
+  function movePointerDrag(ev){
+    if (!pointerDrag || ev.pointerId !== pointerDrag.pointerId) return;
+    ev.preventDefault();
+    if (Math.abs(ev.clientX - pointerDrag.startX) > 6 || Math.abs(ev.clientY - pointerDrag.startY) > 6) {
+      pointerDrag.moved = true;
+    }
+    var g = pointerDrag.ghost;
+    g.style.left = (ev.clientX - g.offsetWidth / 2) + 'px';
+    g.style.top = (ev.clientY - g.offsetHeight / 2) + 'px';
+    $('insertZone').classList.toggle('dragover', isInsideZone(ev.clientX, ev.clientY));
+  }
+
+  function endPointerDrag(ev){
+    if (!pointerDrag || ev.pointerId !== pointerDrag.pointerId) return;
+    var drag = pointerDrag;
+    pointerDrag = null;
+    drag.ghost.remove();
+    $('insertZone').classList.remove('dragover');
+    if (drag.moved){
+      suppressClick = true;
+      setTimeout(function(){ suppressClick = false; }, 400);
+      if (isInsideZone(ev.clientX, ev.clientY)) insertMaterial(drag.material);
+    }
+  }
+
+  function cancelPointerDrag(ev){
+    if (!pointerDrag || ev.pointerId !== pointerDrag.pointerId) return;
+    pointerDrag.ghost.remove();
+    pointerDrag = null;
+    $('insertZone').classList.remove('dragover');
+  }
+
+  function render(){
+    applyStaticTexts();
+    renderShelfLabels();
+    renderItems();
+  }
+
+  /* ---------------- Actions ---------------- */
+  function showToast(m, grams){
+    var el = $('toast');
+    $('toastEmoji').textContent = EMOJI[m];
+    $('toastText').textContent = t('detected', { material: matName(m) });
+    $('toastPts').textContent = formatKg(grams) + ' · +' + linePoints(m, grams);
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 1900);
+  }
+
+  function insertMaterial(m){
+    if (state.busy || state.tx) return;
+    state.busy = true;
+    var zone = $('insertZone');
+    zone.classList.add('scanning');
+    $('scanEmoji').textContent = EMOJI[m];
+    $('confirmBtn').disabled = true;
+    clearTimeout(analyzeTimer);
+    analyzeTimer = setTimeout(function(){
+      var range = WEIGHT_RANGE[m];
+      var grams = randInt(range[0], range[1]);
+      var cur = state.items[m] || { count: 0, grams: 0 };
+      cur.count += 1;
+      cur.grams += grams;
+      state.items[m] = cur;
+      state.busy = false;
+      zone.classList.remove('scanning');
+      showToast(m, grams);
+      render();
+    }, 1150);
+  }
+
+  function removeMaterial(m){
+    var it = state.items[m];
+    if (!it) return;
+    // remove the most recently added average chunk: simple decrement by one item,
+    // reducing grams proportionally to the last unit if known is not stored; remove one unit's average.
+    if (it.count <= 1){
+      delete state.items[m];
+    } else {
+      var avg = Math.round(it.grams / it.count);
+      it.count -= 1;
+      it.grams = Math.max(0, it.grams - avg);
+    }
+    render();
+  }
+
+  function clearAll(){
+    if (state.busy) return;
+    state.items = {};
+    render();
+  }
+
+  function confirmTransaction(){
+    if (state.busy) return;
+    var tot = totals();
+    if (tot.count === 0) return;
+    var items = [];
+    ORDER.forEach(function(m){
+      var it = state.items[m];
+      if (it && it.count > 0){
+        items.push({
+          materialType: m,
+          weightGrams: it.grams,
+          points: linePoints(m, it.grams)
+        });
+      }
+    });
+    var totalPoints = items.reduce(function(s, i){ return s + i.points; }, 0);
+    var totalWeight = items.reduce(function(s, i){ return s + i.weightGrams; }, 0);
+    var tx = {
+      version: 2,
+      type: 'collection_receipt',
+      transactionId: uuid(),
+      points: totalPoints,
+      createdAt: new Date().toISOString(),
+      items: items
+    };
+    state.tx = tx;
+    drawQR(tx);
+    renderReceipt(tx, totalWeight, totalPoints);
+    $('stage').style.display = 'none';
+    $('receiptWrap').classList.add('show');
+  }
+
+  function renderReceipt(tx, totalWeight, totalPoints){
+    $('heroPoints').textContent = '+' + formatPoints(totalPoints);
+    $('sumWeightVal').textContent = formatKg(totalWeight);
+    $('txId').textContent = t('txId') + ': ' + tx.transactionId;
+    var wrap = $('summaryRows');
+    wrap.innerHTML = '';
+    tx.items.forEach(function(it){
+      var row = document.createElement('div');
+      row.className = 'sum-row';
+      row.innerHTML = '<span class="s-emoji"></span><span class="s-name"></span><span class="s-kg"></span><span class="s-pts"></span>';
+      row.querySelector('.s-emoji').textContent = EMOJI[it.materialType];
+      row.querySelector('.s-name').textContent = matName(it.materialType);
+      row.querySelector('.s-kg').textContent = formatKg(it.weightGrams);
+      row.querySelector('.s-pts').textContent = '+' + formatPoints(it.points);
+      wrap.appendChild(row);
+    });
+  }
+
+  function drawQR(tx){
+    var canvas = $('qrCanvas');
+    var text = JSON.stringify(tx);
+    var qr = qrcode(0, 'M');
+    qr.addData(text);
+    qr.make();
+    var n = qr.getModuleCount();
+    var quiet = 4;
+    var cells = n + quiet * 2;
+    var scale = Math.max(6, Math.round(1400 / cells));
+    canvas.width = cells * scale;
+    canvas.height = cells * scale;
+    var ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = '#0B2540';
+    for (var r = 0; r < n; r++){
+      for (var c = 0; c < n; c++){
+        if (qr.isDark(r, c)){
+          ctx.fillRect((c + quiet) * scale, (r + quiet) * scale, scale, scale);
+        }
+      }
+    }
+  }
+
+  function resetTransaction(){
+    state.tx = null;
+    state.items = {};
+    state.busy = false;
+    $('receiptWrap').classList.remove('show');
+    $('stage').style.display = '';
+    render();
+  }
+
+  /* ---------------- Demo selector (long press) ---------------- */
+  function openDemo(){
+    var grid = $('demoGrid');
+    grid.innerHTML = '';
+    ORDER.forEach(function(m){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'demo-btn';
+      b.innerHTML = '<span class="d-emoji">'+EMOJI[m]+'</span><span class="nm"></span><small></small>';
+      b.querySelector('.nm').textContent = matName(m);
+      b.querySelector('small').textContent = RATES[m] + ' / kg';
+      b.addEventListener('click', function(){
+        closeDemo();
+        pendingMaterial = m;
+        // slight delay so modal closing animation is not seen; then insert
+        setTimeout(function(){ insertMaterial(m); pendingMaterial = null; }, 120);
+      });
+      grid.appendChild(b);
+    });
+    $('demoBackdrop').classList.add('show');
+  }
+  function closeDemo(){ $('demoBackdrop').classList.remove('show'); }
+
+  /* ---------------- Events ---------------- */
+  var pressTimer = null;
+  var longPressed = false;
+  var zone = $('insertZone');
+
+  function cancelPress(){ clearTimeout(pressTimer); pressTimer = null; }
+
+  zone.addEventListener('pointerdown', function(ev){
+    if (state.busy || state.tx) return;
+    longPressed = false;
+    cancelPress();
+    pressTimer = setTimeout(function(){
+      longPressed = true;
+      openDemo();
+    }, 620);
+  });
+  zone.addEventListener('pointerup', function(){
+    cancelPress();
+    if (longPressed){ longPressed = false; return; }
+    if (state.busy || state.tx) return;
+    insertMaterial(pickRandomMaterial());
+  });
+  zone.addEventListener('pointerleave', cancelPress);
+  zone.addEventListener('pointercancel', cancelPress);
+  zone.addEventListener('contextmenu', function(ev){
+    ev.preventDefault();
+    if (!state.busy && !state.tx) openDemo();
+  });
+  zone.addEventListener('keydown', function(ev){
+    if (ev.key === 'Enter' || ev.key === ' '){
+      ev.preventDefault();
+      if (!state.busy && !state.tx) insertMaterial(pickRandomMaterial());
+    }
+  });
+
+  // desktop drag & drop from the product shelf
+  zone.addEventListener('dragover', function(ev){
+    if (state.busy || state.tx) return;
+    ev.preventDefault();
+    ev.dataTransfer.dropEffect = 'copy';
+    zone.classList.add('dragover');
+  });
+  zone.addEventListener('dragleave', function(ev){
+    if (!zone.contains(ev.relatedTarget)) zone.classList.remove('dragover');
+  });
+  zone.addEventListener('drop', function(ev){
+    ev.preventDefault();
+    zone.classList.remove('dragover');
+    if (state.busy || state.tx) return;
+    var m = ev.dataTransfer.getData('text/plain');
+    if (ORDER.indexOf(m) >= 0) insertMaterial(m);
+  });
+
+  // keyboard shortcuts for demo (desktop): 1..5 select material, Esc closes modal
+  document.addEventListener('keydown', function(ev){
+    if (ev.key === 'Escape'){ closeDemo(); return; }
+    if (state.tx) { if (ev.key === 'Enter') resetTransaction(); return; }
+    if (state.busy) return;
+    var idx = ['1','2','3','4','5'].indexOf(ev.key);
+    if (idx >= 0){ insertMaterial(ORDER[idx]); }
+  });
+
+  $('confirmBtn').addEventListener('click', confirmTransaction);
+  $('clearBtn').addEventListener('click', clearAll);
+  $('newTxBtn').addEventListener('click', resetTransaction);
+  $('demoCancel').addEventListener('click', closeDemo);
+  $('demoBackdrop').addEventListener('click', function(ev){ if (ev.target === $('demoBackdrop')) closeDemo(); });
+  Array.prototype.forEach.call(document.querySelectorAll('#langSwitch button'), function(b){
+    b.addEventListener('click', function(){
+      lang = b.getAttribute('data-lang');
+      try { localStorage.setItem('kiosk_lang', lang); } catch(e){}
+      if (state.tx) { renderReceipt(state.tx, state.tx.items.reduce(function(s,i){return s+i.weightGrams;},0), state.tx.points); }
+      render();
+    });
+  });
+
+  // prevent pinch zoom / double-tap zoom on kiosk
+  document.addEventListener('gesturestart', function(e){ e.preventDefault(); });
+
+  render();
+
+  buildShelf();
+
+  if (location.hash === '#debug') {
+    setTimeout(function(){
+      var z = document.querySelector('.zone');
+      var st = document.querySelector('.stage');
+      var ic = document.querySelector('.items-card');
+      var dbg = document.createElement('pre');
+      dbg.id = 'debugBox';
+      dbg.textContent = JSON.stringify({
+        inner: window.innerWidth,
+        docScroll: document.documentElement.scrollWidth,
+        bodyScroll: document.body.scrollWidth,
+        stage: st.getBoundingClientRect().width,
+        zone: z.getBoundingClientRect().width,
+        items: ic.getBoundingClientRect().width,
+        header: document.querySelector('header').getBoundingClientRect().width,
+        lang: document.getElementById('langSwitch').getBoundingClientRect().width,
+        brand: document.querySelector('.brand').getBoundingClientRect().width
+      });
+      document.body.appendChild(dbg);
+    }, 50);
+  }
+
+  // Automated preview helper: open otomat.html#test to render a sample receipt.
+  if (location.hash === '#test') {
+    state.items = {
+      plastic: { count: 2, grams: 120 },
+      paper: { count: 1, grams: 80 },
+      cardboard: { count: 1, grams: 250 },
+      metal: { count: 1, grams: 30 },
+      glass: { count: 1, grams: 300 }
+    };
+    confirmTransaction();
+    var dbg = document.createElement('pre');
+    dbg.id = 'debugTx';
+    dbg.style.display = 'none';
+    dbg.textContent = JSON.stringify(state.tx);
+    document.body.appendChild(dbg);
+  }
+// Automated drag helper: open otomat.html#dragtest to simulate dropping glass.
+  if (location.hash === '#dragtest') {
+    setTimeout(function(){
+      var dt = new DataTransfer();
+      dt.setData('text/plain', 'glass');
+      var z = $('insertZone');
+      z.dispatchEvent(new DragEvent('dragover', { bubbles: true, cancelable: true, dataTransfer: dt }));
+      z.dispatchEvent(new DragEvent('drop', { bubbles: true, cancelable: true, dataTransfer: dt }));
+      setTimeout(function(){
+        var pre = document.createElement('pre');
+        pre.id = 'debugDrag';
+        pre.textContent = JSON.stringify({
+          glass: state.items.glass || null,
+          busy: state.busy,
+          count: totals().count,
+          points: totals().points,
+          dragover: z.classList.contains('dragover')
+        });
+        document.body.appendChild(pre);
+      }, 1500);
+    }, 150);
+  }
+// Automated touch-drag helper: open otomat.html#pointertest to simulate dragging plastic.
+  if (location.hash === '#pointertest') {
+    setTimeout(function(){
+      var tile = document.querySelector('#productShelf .product-tile');
+      var zr = $('insertZone').getBoundingClientRect();
+      var tr = tile.getBoundingClientRect();
+      var opts = { bubbles: true, cancelable: true, pointerId: 7, pointerType: 'touch', isPrimary: true };
+      tile.dispatchEvent(new PointerEvent('pointerdown', Object.assign({}, opts, { clientX: tr.left + tr.width / 2, clientY: tr.top + tr.height / 2 })));
+      tile.dispatchEvent(new PointerEvent('pointermove', Object.assign({}, opts, { clientX: zr.left + zr.width / 2, clientY: zr.top + zr.height / 2 })));
+      tile.dispatchEvent(new PointerEvent('pointerup', Object.assign({}, opts, { clientX: zr.left + zr.width / 2, clientY: zr.top + zr.height / 2 })));
+      setTimeout(function(){
+        var pre = document.createElement('pre');
+        pre.id = 'debugPointer';
+        pre.textContent = JSON.stringify({
+          plastic: state.items.plastic || null,
+          busy: state.busy,
+          count: totals().count,
+          ghostLeft: document.querySelectorAll('.product-ghost').length
+        });
+        document.body.appendChild(pre);
+      }, 1500);
+    }, 150);
+  }
+})();
+</script>
+</body>
+</html>

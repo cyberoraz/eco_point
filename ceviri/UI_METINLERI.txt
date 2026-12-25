@@ -1,0 +1,302 @@
+# EcoPoint + EcoCollect — UI Çeviri Listesi (Türkçe → Türkmençe)
+# Format: NUMARA | TÜRKÇE ||| TÜRKMENÇE
+# Çeviriyi ||| işaretinden sonra aynı satıra yazıp bana geri gönder.
+# {süslü parantez} ve $değişken yer tutucularını çeviride aynen koru.
+
+### ORTAK (her iki uygulama)
+001 | Ad Soyad ||| 
+002 | Ana Sayfa ||| 
+003 | Ana Sayfaya Dön ||| 
+004 | Ayarlar ||| 
+005 | Bilinmeyen atık türü ||| 
+006 | Bilinmeyen QR sürümü (v{sürüm}). ||| 
+007 | Bu Hafta ||| 
+008 | Bu sayfa doğrudan açılırken beklenen veri eksik. Lütfen ana ekrandan ilgili aksiyonu tekrar dene. ||| 
+009 | Cam ||| 
+010 | Desteklenmeyen atık türü: {ham tür}. ||| 
+011 | Desteklenmeyen QR türü: {tür}. ||| 
+012 | Karbon tasarrufu değeri varsayımsal katsayılarla yapılan tahmindir. ||| 
+013 | Karton ||| 
+014 | Kaydet ||| 
+015 | Kâğıt ||| 
+016 | Merhaba, {ad}! 👋 ||| 
+017 | Metal ||| 
+018 | Plastik ||| 
+019 | QR içeriği çok uzun. ||| 
+020 | QR kodu bozuk veya tanınamadı. ||| 
+021 | QR kodu bozuk: $field alanı boş olamaz. ||| 
+022 | QR kodu bozuk: $field alanı geçersiz. ||| 
+023 | QR kodu bozuk: $field alanı çok uzun. ||| 
+024 | QR kodu bozuk: $field sıfır veya negatif olamaz. ||| 
+025 | QR kodu bozuk: $field tam sayı olmalı. ||| 
+026 | QR kodu bozuk: createdAt alanı geçersiz. ||| 
+027 | QR kodu bozuk: points negatif olamaz. ||| 
+028 | QR kodu bozuk: pointsPerKg geçersiz. ||| 
+029 | QR kodu bozuk: version alanı geçersiz. ||| 
+030 | QR kodu boş. ||| 
+031 | Tamam ||| 
+032 | Tarih ||| 
+033 | Teslimat Başarılı! ||| 
+034 | Tümünü Gör → ||| 
+035 | Vazgeç ||| 
+036 | {puan} puan ||| 
+
+### SADECE ECOPOINT
+037 | %100 geri dönüştürülmüş karton klasör ||| 
+038 | 10 Teslimat ||| 
+039 | 10 teslimat tamamlayarak deneyim kazandın. ||| 
+040 | 12 renk kalem seti ||| 
+041 | 24 renk boya kalemi ||| 
+042 | 25 kg Geri Dönüşüm ||| 
+043 | 3 kilogramdan fazla cam teslim ettin. ||| 
+044 | 3 kilogramdan fazla metal teslim ettin. ||| 
+045 | 5 kg Geri Dönüşüm ||| 
+046 | 5 kilogramdan fazla kâğıt teslim ettin. ||| 
+047 | 5 kilogramdan fazla plastik teslim ettin. ||| 
+048 | 60 yaprak çizgili defter ||| 
+049 | Atık teslim ederek ilk puanını kazan! ||| 
+050 | Atık Teslimini Onayla ||| 
+051 | Atık Türü ||| 
+052 | Avatarını seç ||| 
+053 | Açıklama ||| 
+054 | Ağaç ||| 
+055 | Ağırlık ||| 
+056 | Bakiye: {puan} puan ||| 
+057 | Başarılarım ||| 
+058 | Başlayalım! ||| 
+059 | Bildirim yok ||| 
+060 | Bildirimler ||| 
+061 | Boya Kalemleri ||| 
+062 | Bu işlem daha önce hesabına eklendi. Puan ikinci kez eklenmez. ||| 
+063 | Bu işlem daha önce puanlandı. Puanlar tekrar eklenmez. ||| 
+064 | Bu QR kod öğrenci kartı gibi görünüyor. Görevli uygulamasındaki teslimat sonucu QR kodunu okutmalısın. ||| 
+065 | Bu QR makbuzu geçersiz veya tutarsız; puanlar eklenmedi. ||| 
+066 | Bu teslimat sana ait değil; hesabına eklenmedi. ||| 
+067 | Bu ürün şu an satın alınamaz. ||| 
+068 | Cam Dostu ||| 
+069 | Dayanıklı, geri dönüşümlü kumaştan okul çantası ||| 
+070 | Defter ||| 
+071 | Doğa seninle daha temiz! ||| 
+072 | Dünya Kahramanı ||| 
+073 | Dünya Kahramanı Rozeti ||| 
+074 | Eco Kahramanı ||| 
+075 | EcoPoint'e Aktarma ||| 
+076 | Ekrandaki kod parlak ve net olsun; görevli bu kodu taradığında teslimat başlatılabilir. ||| 
+077 | En az 3 karakter gir ||| 
+078 | Fidan ||| 
+079 | Fiyat: {puan} puan ||| 
+080 | Geri ||| 
+081 | Geri Dön ||| 
+082 | Geri Dönüştürülen ||| 
+083 | Geri Dönüştürülmüş ||| 
+084 | Geri Dönüşümlü Klasör ||| 
+085 | Geri dönüşümlü malzemeden su matarası ||| 
+086 | Geçersiz adet. ||| 
+087 | Görevlinin gösterdiği teslimat QR kodunu bu alana okut ||| 
+088 | Görevliye teslimatta bu kodu göster ||| 
+089 | Henüz puan yok ||| 
+090 | Henüz rozet kazanmadın. İlk teslimatını tamamla! ||| 
+091 | Henüz teslimat yok. QR kodu okutup ilk puanını kazan! ||| 
+092 | İlk atık teslimatını tamamladın! ||| 
+093 | İlk Teslimat ||| 
+094 | İşlem ID ||| 
+095 | İşlem Numarası ||| 
+096 | İşlem Tamamlanmadı ||| 
+097 | Kalem Seti ||| 
+098 | Kamera izni gerekli. Ayarlardan kamera iznini etkinleştirip tekrar dene. ||| 
+099 | Kameraya erişilemiyor ||| 
+100 | Kapat ||| 
+101 | Karbon tasarrufu: {değer} (varsayımsal tahmin) ||| 
+102 | Kayıt sırasında bir sorun oluştu. Lütfen tekrar dene. ||| 
+103 | Kazanılan Puan ||| 
+104 | Kazanıldı: ||| 
+105 | Kitap ||| 
+106 | Kolektif başarı rozeti ||| 
+107 | Kâğıt Koruyucusu ||| 
+108 | Küçük adımlar, büyük değişimler. ||| 
+109 | Kırtasiye ||| 
+110 | Matara ||| 
+111 | Mağaza ||| 
+112 | Mağaza şu an boş ||| 
+113 | Metal Ustası ||| 
+114 | Mevcut Puanın ||| 
+115 | Okul Adı ||| 
+116 | Okul adı gerekli ||| 
+117 | Orman ||| 
+118 | Plastik Kahramanı ||| 
+119 | Profil ||| 
+120 | Profil bulunamadı ||| 
+121 | Profil kaydedilemedi. Lütfen tekrar dene. ||| 
+122 | Profil yalnızca bu cihazda saklanır; internet gerekmez. ||| 
+123 | Profili Düzenle ||| 
+124 | Profilin, puan geçmişin, rozetlerin ve ödül siparişlerin bu cihazdan kalıcı olarak silinecek. Bu işlem geri alınamaz. ||| 
+125 | Profilini Oluştur ||| 
+126 | Profilini oluşturduktan sonra burada QR kodunuzu görebilirsiniz. ||| 
+127 | Puan ||| 
+128 | Puan Geçmişi ||| 
+129 | Puan kazandığında ve rozet takıldığında bildirimler burada görünür. ||| 
+130 | Puanlar ||| 
+131 | Puanları Hesabıma Ekle ||| 
+132 | Puanların hesabına eklendi ||| 
+133 | QR Okunamadı ||| 
+134 | QR Tara ||| 
+135 | Rozet ||| 
+136 | Satın Al ||| 
+137 | Satın alma tamamlanamadı. Lütfen tekrar dene. ||| 
+138 | Seviyen ||| 
+139 | Sil ||| 
+140 | Son Teslimatlar ||| 
+141 | Stok: {adet} adet ||| 
+142 | Stokta yok ||| 
+143 | Sürgün ||| 
+144 | Sınıf (ör. 5-A) ||| 
+145 | Sınıf gerekli ||| 
+146 | Sırt Çantası ||| 
+147 | Tekrar Dene ||| 
+148 | Teslim Tarihi ||| 
+149 | Teslimat Doğrulandı! ||| 
+150 | Teslimat Makbuzunu Tara ||| 
+151 | Teslimat onaylanamadı. Tekrar dene. ||| 
+152 | Teslimat onaylandı ||| 
+153 | Teslimat Puanı ||| 
+154 | Topladığın atıklar puanına dönüşür, puanlarınla okul eşyalarına sahip ol! ||| 
+155 | Toplam Atık ||| 
+156 | Toplam Puan ||| 
+157 | Toplam Puanın ||| 
+158 | Toplamda 25 kilogram atık teslim ettin. ||| 
+159 | Toplamda 5 kilogram atık teslim ettin. ||| 
+160 | Tüm veriler silinsin mi? ||| 
+161 | Tümünü Gör ||| 
+162 | Yaprak ||| 
+163 | Yaş grubuna uygun okuma kitabı ||| 
+164 | Yaşam Bahçesi ||| 
+165 | Yeni rozet ||| 
+166 | Yeni rozet: {rozet adı} ||| 
+167 | Yeniden Tara ||| 
+168 | Yerel Verileri Sıfırla ||| 
+169 | Yetersiz puan ||| 
+170 | Yetersiz puan bakiyesi. ||| 
+171 | Yetersiz puan! {eksik puan} puandan fazlasına ihtiyacın var. ||| 
+172 | {atık türü} teslim edildi · {ağırlık} ||| 
+173 | {atık türü} · {ağırlık} ||| 
+174 | {atık türü} · {ağırlık} · +{puan} puan ||| 
+175 | {haftalık kg} / {hedef kg} kg ||| 
+176 | {mevcut kg} / {hedef kg} kg ||| 
+177 | {puan} PUAN ||| 
+178 | {ödül adı} ×{adet} · −{puan} puan · Sipariş: {tarih} ||| 
+179 | {ödül adı} ödülü alındı ×{adet} · −{puan} puan ||| 
+180 | {ödül adı} ödülü alındı! ||| 
+181 | Ödül ||| 
+182 | Ödül alındı! ||| 
+183 | Ödül Harcaması ||| 
+184 | Ödül Mağazası ||| 
+185 | Ödüller okul yetkilileri tarafından tanımlanır. ||| 
+186 | Önce bir öğrenci profili oluşturmalısın. ||| 
+187 | Önce profilini oluştur. ||| 
+188 | Öğrenci numarası (isteğe bağlı) ||| 
+189 | Öğrenci QR Kodum ||| 
+190 | Öğretmeninden teslim alabilirsin 🎁 ||| 
+191 | Ürün bulunamadı. ||| 
+192 | Ürün satışta değil. ||| 
+193 | Ürün stokta yok. ||| 
+
+### SADECE ECOCOLLECT
+194 | * {karbon notu} ||| 
+195 | Atık türü dağılımı (kg) ||| 
+196 | Atık Türü Seçin ||| 
+197 | Atıklar değer, doğa gelecek. ||| 
+198 | Açık ||| 
+199 | Ağırlık (kg) ||| 
+200 | Ağırlık en az {min ağırlık} olmalı. ||| 
+201 | Ağırlık geçersiz; sayı girin. ||| 
+202 | Başla ||| 
+203 | Bozuk veya geçersiz yedek dosyası. ||| 
+204 | Bu atık türü devre dışı; ayarlardan bakın. ||| 
+205 | Bu bilgiler yalnızca cihazında saklanır ve teslimat kayıtlarında görevli kimliği olarak kullanılır. ||| 
+206 | Bu bir teslimat makbuzu; buraya öğrenci kimlik QR okutulmalı. ||| 
+207 | Bu hafta (kg) ||| 
+208 | Bugün ||| 
+209 | Bugün de doğa için birlikteyiz. ||| 
+210 | Bugünkü Teslimat ||| 
+211 | Cam şişeler ve kavanozlar ||| 
+212 | Cmt ||| 
+213 | CO₂ tasarrufu* ||| 
+214 | Cum ||| 
+215 | Dağıtılan puan ||| 
+216 | Defter, gazete ve kağıtlar ||| 
+217 | Desteklenmeyen QR türü. ||| 
+218 | Devre dışı ||| 
+219 | Doğrulandı, tartım ekranı açılıyor... ||| 
+220 | EcoCollect çevrimdışı çalışır; tüm veriler yalnızca bu cihazda saklanır. ||| 
+221 | Evet, sıfırla ||| 
+222 | Geçersiz oran. ||| 
+223 | Geçmiş ||| 
+224 | Görevli ||| 
+225 | Görevli profili oluştur ||| 
+226 | Haftalık İstatistik ||| 
+227 | Henüz teslimat yok. İlk öğrenci QR kodunu okut. ||| 
+228 | Hesaplanan Puan ||| 
+229 | İsim (en az 2 karakter) ve toplama noktası zorunludur. ||| 
+230 | İçe Aktar ||| 
+231 | İçe aktarım tamamlanamadı. ||| 
+232 | İşlem No ||| 
+233 | İşlem numarası kopyalandı ||| 
+234 | İşlem numarasını kopyala ||| 
+235 | JSON yedek dışa aktar ||| 
+236 | JSON yedek içe aktar (birleştir) ||| 
+237 | JSON yedeği yapıştır ||| 
+238 | Karton kutular ve mukavva ||| 
+239 | Kaydediliyor… ||| 
+240 | Kaydet ve Makbuz QR Göster ||| 
+241 | Kayıt bulunamadı. ||| 
+242 | kg CO₂ ||| 
+243 | Konserve ve alüminyum kutular ||| 
+244 | Koyu ||| 
+245 | Oran güncellenemedi. ||| 
+246 | Paz ||| 
+247 | Per ||| 
+248 | Profil bilgileri ||| 
+249 | Profil oluşturulamadı. Lütfen tekrar deneyin. ||| 
+250 | Puan oranları (puan/kg) ||| 
+251 | Puan oranı geçersiz; ayarlardan kontrol edin. ||| 
+252 | Pzt ||| 
+253 | QR okunamadı: {hata} ||| 
+254 | QR okunamadı; tekrar deneyin. ||| 
+255 | Raporlar ||| 
+256 | Sal ||| 
+257 | Sistem ||| 
+258 | Son 7 gün ||| 
+259 | Son İşlemler ||| 
+260 | Tek seferde en fazla {max ağırlık} kabul ediliyor. ||| 
+261 | Tema ||| 
+262 | Teslimat ||| 
+263 | Teslimat kaydedilemedi; tekrar deneyin. ||| 
+264 | Teslimat kayıtları, puan oranları ve aktif profil kalıcı olarak silinir. Bu işlem geri alınamaz. Devam edilsin mi? ||| 
+265 | Teslimat Tamamlandı ||| 
+266 | Toplam ağırlık ||| 
+267 | Toplam: {ağırlık} ||| 
+268 | Toplama Noktası ||| 
+269 | Toplama noktası ||| 
+270 | Toplama noktası (örn. Okul Bahçesi) ||| 
+271 | Toplama noktası belirtilmedi ||| 
+272 | Tüm veriler silinecek ||| 
+273 | Tüm veriler sıfırlandı. ||| 
+274 | Tüm verileri sıfırla ||| 
+275 | Tümü ||| 
+276 | Varsayılanlara dön ||| 
+277 | Veri yok. ||| 
+278 | Yedek dosyası cihazda kaydedildi: {dosya yolu} ||| 
+279 | Yedek JSON içeriğini buraya yapıştırın… ||| 
+280 | Yedek kaydedildi ||| 
+281 | Yedek ve taşıma ||| 
+282 | Yeni Teslimat ||| 
+283 | {atık türü} oranı güncellendi. Eski teslimatlar etkilenmez. ||| 
+284 | {sayı} kayıt içe aktarıldı. ||| 
+285 | Çar ||| 
+286 | Önce atık türünü seçin. ||| 
+287 | Öğrenci adı veya ID ara… ||| 
+288 | Öğrenci Doğrulandı ||| 
+289 | Öğrenci EcoPoint uygulamasında "QR ile Puan Al" butonundan bu kodu okutmalı. ||| 
+290 | Öğrenci QR Okut ||| 
+291 | Öğrencinin EcoPoint uygulamasındaki kimlik QR kodunu kutucuğun içine tutun. Yalnızca öğrenci QR kabul edilir. ||| 
+292 | Şişe, poşet ve plastik kaplar ||| 
